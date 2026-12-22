@@ -6,18 +6,17 @@
   /* Picto-inspired palette tokens */
   --color-primary: #a53dff;
   --color-primary-dark: #8431cc;
-  --color-secondary: #333333;
+  --color-primary-soft: #edd8ff;
   --color-primary-tint: #f6ebff;
+  --color-secondary: #333333;
   --color-borderPrimary: #e6e8eb;
   --color-textPrimary: #132238;
-  --color-picto-primary-soft: #edd8ff;
+   --color-textSoecondary: #556070;
+   --color-muted: #697484;
+   --color-surface: #f0f1f3;
 
-  
   --color-picto-navy-soft: #2b384c;
-  --color-picto-body: #556070;
-  --color-picto-muted: #697484;
   --color-picto-subtle: #87909d;
-  --color-picto-surface: #f0f1f3;
   --color-picto-surface-light: #f8f9fb;
   
 }
@@ -64,7 +63,7 @@ body {
 }
 
 /* Soft elevated card shadows matching Picto */
-.picto-card-shadow {
+.card-shadow {
   box-shadow: 0 36px 105px 0 rgba(43, 56, 76, 0.1);
 }
 
@@ -144,4 +143,16 @@ body {
 
 .zoomButton {
     @apply cursor-pointer transition-transform duration-200 ease-in-out hover:scale-110 active:scale-95;
+}
+
+.title{
+  @apply text-sm font-semibold uppercase tracking-widest text-primary;
+}
+
+.subtitle{
+ @apply text-3xl font-bold leading-tight tracking-tight text-textPrimary sm:text-4xl;
+}
+
+.content{
+  @apply space-y-4 text-base leading-relaxed text-textSoecondary;
 }

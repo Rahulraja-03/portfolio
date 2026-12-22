@@ -67,7 +67,7 @@ export default function ContactSection() {
       className="relative z-10 -mb-24 bg-transparent pt-20 lg:-mb-28 lg:pt-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 gap-10 rounded-2xl border border-[#E6E8EB]/80 bg-white p-6 picto-card-shadow sm:p-10 lg:grid-cols-12 lg:gap-12 lg:p-16">
+        <div className="grid grid-cols-1 gap-10 rounded-2xl border border-[#E6E8EB]/80 bg-white p-6 card-shadow sm:p-10 lg:grid-cols-12 lg:gap-12 lg:p-16">
           {/* Left column: Contact info */}
           <div className="lg:col-span-5">
             <h2 className="text-3xl font-bold tracking-tight text-[#132238] sm:text-4xl">
