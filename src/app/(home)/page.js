@@ -3,7 +3,6 @@ import {
   PROCESS_SECTION,
   PROFILE,
 } from "@/data/profile";
-import { EXPERIENCE } from "@/data/experience";
 import {
   ADDITIONAL_TECHNOLOGIES,
   EDUCATION,
@@ -12,12 +11,13 @@ import {
 import Navbar from "@/views/Navbar";
 import Footer from "@/views/Footer";
 import IconComponent from "@/components/IconComponent";
-import ProjectsSection from "@/components/ProjectsSection";
+import ProjectsSection from "@/views/ProjectsSection";
 import ContactSection from "@/components/ContactSection";
 import ScrollReveal from "@/components/ScrollReveal";
 import Home from "@/views/Home";
 import About from "@/views/About";
 import Process from "@/views/Process";
+import Experience from "@/views/ExperienceSection";
 
 export default function Page() {
   return (
@@ -28,115 +28,7 @@ export default function Page() {
           <Home />
           <About />
           <Process />
-
-          {/* ======================== EXPERIENCE TIMELINE ======================== */}
-          <section id="experience" className="bg-surface-light py-20 lg:py-28">
-            <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-              <ScrollReveal className="mx-auto max-w-2xl text-center">
-                <p className="text-sm font-semibold uppercase tracking-widest text-primary">
-                  Career Journey
-                </p>
-                <h2 className="mt-2 text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl lg:text-[44px]">
-                  Experience
-                </h2>
-                <p className="mt-4 text-base leading-relaxed text-muted">
-                  3 years of hands-on full stack delivery across product teams,
-                  building reliable APIs, data systems, and modern web interfaces.
-                </p>
-              </ScrollReveal>
-
-              <div className="mt-14 space-y-8">
-                {EXPERIENCE.map((job, idx) => (
-                  <ScrollReveal key={job.id} delay={idx * 90}>
-                    <article className="relative overflow-hidden rounded-2xl border border-borderPrimary bg-white p-6 picto-soft-shadow sm:p-8 lg:p-10">
-                      {/* Left purple accent stripe */}
-                      <span
-                        aria-hidden="true"
-                        className={`absolute bottom-0 left-0 top-0 w-1.5 ${job.isCurrent ? "bg-primary" : "bg-primary-soft"
-                          }`}
-                      />
-
-                      <div className="flex flex-col gap-4 border-b border-surface pb-6 md:flex-row md:items-center md:justify-between">
-                        <div className="flex items-start gap-4">
-                          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary-tint text-primary">
-                            <IconComponent iconName="building" iconSize={22} />
-                          </span>
-                          <div>
-                            <div className="flex flex-wrap items-center gap-2.5">
-                              <h3 className="text-xl font-bold text-textPrimary sm:text-2xl">
-                                {job.company}
-                              </h3>
-                              {job.isCurrent && (
-                                <span className="rounded-full bg-primary-soft px-3 py-0.5 text-xs font-semibold text-primary-dark">
-                                  Current
-                                </span>
-                              )}
-                            </div>
-                            <p className="mt-1 text-base font-medium text-primary">
-                              {job.role}
-                            </p>
-                          </div>
-                        </div>
-
-                        <div className="flex items-center gap-2 rounded-lg bg-surface-light px-4 py-2 text-sm font-semibold text-navy-soft md:shrink-0">
-                          <IconComponent
-                            iconName="calendar"
-                            iconSize={16}
-                            iconColor="#A53DFF"
-                          />
-                          {job.period}
-                        </div>
-                      </div>
-
-                      <p className="mt-6 text-base leading-relaxed text-textSoecondary">
-                        {job.summary}
-                      </p>
-
-                      <ul className="mt-5 grid grid-cols-1 gap-3 md:grid-cols-2">
-                        {job.highlights.map((highlight) => (
-                          <li
-                            key={highlight}
-                            className="flex items-start gap-2.5 text-sm leading-relaxed text-navy-soft"
-                          >
-                            <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary-tint">
-                              <IconComponent
-                                iconName="check"
-                                iconSize={12}
-                                iconColor="#A53DFF"
-                              />
-                            </span>
-                            <span>{highlight}</span>
-                          </li>
-                        ))}
-                      </ul>
-
-                      <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-surface pt-5">
-                        <div className="flex flex-wrap gap-2">
-                          {job.projectTitles.map((title) => (
-                            <span
-                              key={title}
-                              className="rounded-md bg-surface px-2.5 py-1 text-xs font-semibold text-textPrimary"
-                            >
-                              {title}
-                            </span>
-                          ))}
-                        </div>
-                        <a
-                          href="#projects"
-                          className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary transition-colors hover:text-primary-dark"
-                        >
-                          View projects
-                          <IconComponent iconName="arrowRight" iconSize={15} />
-                        </a>
-                      </div>
-                    </article>
-                  </ScrollReveal>
-                ))}
-              </div>
-            </div>
-          </section>
-
-          {/* ======================== PROJECTS / PORTFOLIO ======================== */}
+          <Experience />
           <ProjectsSection />
 
           {/* ======================== DARK NAVY CTA BAND ======================== */}
@@ -212,7 +104,7 @@ export default function Page() {
                 <div className="space-y-4 lg:col-span-7">
                   {SKILL_GROUPS.map((group, idx) => (
                     <ScrollReveal key={group.category} delay={idx * 50}>
-                      <article className="group relative overflow-hidden rounded-xl border border-borderPrimary/60 bg-white p-6 picto-soft-shadow transition-all hover:border-primary-soft">
+                      <article className="group relative overflow-hidden rounded-xl border border-borderPrimary/60 bg-white p-6 soft-shadow transition-all hover:border-primary-soft">
                         <span
                           aria-hidden="true"
                           className="absolute bottom-0 left-0 top-0 w-1.5 bg-transparent transition-colors group-hover:bg-primary"
@@ -266,7 +158,7 @@ export default function Page() {
               <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
                 {EDUCATION.map((edu, idx) => (
                   <ScrollReveal key={edu.id} delay={idx * 70}>
-                    <article className="flex h-full flex-col rounded-xl border border-borderPrimary bg-white p-7 picto-hover-shadow">
+                    <article className="flex h-full flex-col rounded-xl border border-borderPrimary bg-white p-7 hover-shadow">
                       <div className="flex items-center justify-between gap-3">
                         <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary-soft/70 text-primary">
                           <IconComponent iconName={edu.icon} iconSize={24} />

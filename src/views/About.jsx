@@ -18,7 +18,7 @@ export default function About() {
                         <div className="flex flex-col items-center lg:col-span-5">
                             <div className="relative w-full max-w-[320px] rounded-xl bg-surface p-5 pb-12">
                                 <ProfileCard isDetail={false} />
-                                <div className="absolute -bottom-5 left-1/2 flex -translate-x-1/2 items-center gap-2 rounded-lg border border-borderPrimary bg-white p-2 picto-soft-shadow">
+                                <div className="absolute -bottom-5 left-1/2 flex -translate-x-1/2 items-center gap-2 rounded-lg border border-borderPrimary bg-white p-2 soft-shadow">
                                     <Button btnType={'iconBtn'} btnDesign={'h-10 w-10 normalButton'}
                                         iconSide={"left"} iconName={"mail"} iconSize={18} onConfirm={() => { }} />
                                     <Button btnType={'iconBtn'} btnDesign={'h-10 w-10 normalButton'}

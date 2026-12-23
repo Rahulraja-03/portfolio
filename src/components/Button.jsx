@@ -2,7 +2,7 @@ import IconComponent from "./IconComponent";
 
 export default function Button({
     btnType = 'primary', btnDesign, btnName, onConfirm, radius= 'rounded-md',
-    iconSide, iconName, iconSize
+    iconSide, iconName, iconSize, count, countDesign
 }){
     
     let type = "";
@@ -32,18 +32,23 @@ export default function Button({
         case "iconBtn":
             type = "rounded-md text-primary transition-colors hover:bg-primary hover:text-white";
             break;
-            
+
+        case "textBtn":
+            type = "text-sm font-semibold text-primary transition-colors hover:text-primary-dark";
+            break;
+
         default:
-            type = '';
+            type = 'text-sm font-semibold text-primary transition-colors hover:text-primary-dark';
             break;
     }
     
     return(
-        <button type="button" className={`${type} ${btnDesign} ${radius} flex items-center justify-center gap-2`}
+        <button type="button" className={`${type} ${btnDesign} ${radius} flex items-center justify-center ${count ? 'gap-1.5' : 'gap-2'}`}
         onClick={onConfirm}>
             {iconSide == "left" && (<IconComponent iconName={iconName} iconSize={iconSize} />)}
             {btnName}
             {iconSide == "right" && (<IconComponent iconName={iconName} iconSize={iconSize} />)}
+            {count && <span className={`rounded-full px-2 py-0.5 text-xs ${countDesign}`}>{count}</span>}
         </button>
     );
 }

@@ -105,7 +105,7 @@ export default function ProjectCard({ project, onSelect }) {
   const extraCount = project.technologies.length - visibleTech.length;
 
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-borderPrimary bg-white picto-hover-shadow">
+    <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-borderPrimary bg-white hover-shadow">
       <ProjectVisualPreview project={project} />
 
       <div className="flex flex-1 flex-col p-6">
