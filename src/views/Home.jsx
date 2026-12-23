@@ -11,7 +11,7 @@ export default function Home() {
     return (
         <>
             <section id="home" className="hero-ambient-bg pt-8 lg:pt-20">
-                <div className="mx-auto max-w-7xl px-4 pb-24 sm:px-6 lg:px-8 lg:pb-32">
+                <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                     <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
                         {/* Left column */}
                         <div className="lg:col-span-7">

@@ -35,7 +35,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${workSans.variable} scroll-smooth`}>
-      <body className="min-h-screen bg-white font-sans text-[#132238] antialiased selection:bg-[#EDD8FF] selection:text-[#132238]">
+      <body className="min-h-screen bg-white font-sans text-textPrimary antialiased selection:bg-primary-soft selection:text-textPrimary">
         {children}
       </body>
     </html>

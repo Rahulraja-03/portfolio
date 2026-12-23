@@ -11,13 +11,12 @@
   --color-secondary: #333333;
   --color-borderPrimary: #e6e8eb;
   --color-textPrimary: #132238;
-   --color-textSoecondary: #556070;
-   --color-muted: #697484;
-   --color-surface: #f0f1f3;
-
-  --color-picto-navy-soft: #2b384c;
-  --color-picto-subtle: #87909d;
-  --color-picto-surface-light: #f8f9fb;
+  --color-textSoecondary: #556070;
+  --color-muted: #697484;
+  --color-surface: #f0f1f3;
+  --color-navy-soft: #2b384c;
+  --color-subtle: #87909d;
+  --color-surface-light: #f8f9fb;
   
 }
 

@@ -1,8 +1,5 @@
-import Image from "next/image";
-import profileImage from "@/assets/images/profile.png";
 import {
   CTA_BANNER,
-  HERO_STATS,
   PROCESS_SECTION,
   PROFILE,
 } from "@/data/profile";
@@ -33,7 +30,7 @@ export default function Page() {
           {/* ======================== WORK PROCESS (2x2 staggered grid) ======================== */}
           <section
             id="process"
-            className="-mt-16 bg-[#F0F1F3] pb-20 pt-36 lg:-mt-20 lg:pb-28 lg:pt-44"
+            className="-mt-16 bg-surface pb-20 pt-36 lg:-mt-20 lg:pb-28 lg:pt-44"
           >
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
               <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
@@ -42,10 +39,10 @@ export default function Page() {
                   <p className="text-sm font-semibold uppercase tracking-widest text-[#A53DFF]">
                     Core Capabilities
                   </p>
-                  <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#132238] sm:text-4xl lg:text-[44px]">
+                  <h2 className="mt-2 text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl lg:text-[44px]">
                     {PROCESS_SECTION.heading}
                   </h2>
-                  <div className="mt-5 space-y-4 text-base leading-relaxed text-[#697484]">
+                  <div className="mt-5 space-y-4 text-base leading-relaxed text-muted">
                     {PROCESS_SECTION.paragraphs.map((text) => (
                       <p key={text}>{text}</p>
                     ))}
@@ -61,13 +58,13 @@ export default function Page() {
                       className={idx % 2 === 1 ? "sm:mt-8" : ""}
                     >
                       <article className="group h-full rounded-xl bg-white p-7 picto-soft-shadow transition-all hover:-translate-y-1">
-                        <div className="flex h-14 w-14 items-center justify-center rounded-lg bg-[#EDD8FF]/70 text-[#A53DFF] transition-colors group-hover:bg-[#A53DFF] group-hover:text-white">
+                        <div className="flex h-14 w-14 items-center justify-center rounded-lg bg-primary-soft/70 text-[#A53DFF] transition-colors group-hover:bg-[#A53DFF] group-hover:text-white">
                           <IconComponent iconName={item.icon} iconSize={26} />
                         </div>
-                        <h3 className="mt-6 text-lg font-semibold text-[#132238]">
+                        <h3 className="mt-6 text-lg font-semibold text-textPrimary">
                           {item.step}. {item.title}
                         </h3>
-                        <p className="mt-2.5 text-sm leading-relaxed text-[#556070]">
+                        <p className="mt-2.5 text-sm leading-relaxed text-textSoecondary">
                           {item.description}
                         </p>
                       </article>
@@ -79,16 +76,16 @@ export default function Page() {
           </section>
 
           {/* ======================== EXPERIENCE TIMELINE ======================== */}
-          <section id="experience" className="bg-[#F8F9FB] py-20 lg:py-28">
+          <section id="experience" className="bg-surface-light py-20 lg:py-28">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
               <ScrollReveal className="mx-auto max-w-2xl text-center">
                 <p className="text-sm font-semibold uppercase tracking-widest text-[#A53DFF]">
                   Career Journey
                 </p>
-                <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#132238] sm:text-4xl lg:text-[44px]">
+                <h2 className="mt-2 text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl lg:text-[44px]">
                   Experience
                 </h2>
-                <p className="mt-4 text-base leading-relaxed text-[#697484]">
+                <p className="mt-4 text-base leading-relaxed text-muted">
                   3 years of hands-on full stack delivery across product teams,
                   building reliable APIs, data systems, and modern web interfaces.
                 </p>
@@ -97,26 +94,26 @@ export default function Page() {
               <div className="mt-14 space-y-8">
                 {EXPERIENCE.map((job, idx) => (
                   <ScrollReveal key={job.id} delay={idx * 90}>
-                    <article className="relative overflow-hidden rounded-2xl border border-[#E6E8EB] bg-white p-6 picto-soft-shadow sm:p-8 lg:p-10">
+                    <article className="relative overflow-hidden rounded-2xl border border-borderPrimary bg-white p-6 picto-soft-shadow sm:p-8 lg:p-10">
                       {/* Left purple accent stripe */}
                       <span
                         aria-hidden="true"
-                        className={`absolute bottom-0 left-0 top-0 w-1.5 ${job.isCurrent ? "bg-[#A53DFF]" : "bg-[#EDD8FF]"
+                        className={`absolute bottom-0 left-0 top-0 w-1.5 ${job.isCurrent ? "bg-[#A53DFF]" : "bg-primary-soft"
                           }`}
                       />
 
-                      <div className="flex flex-col gap-4 border-b border-[#F0F1F3] pb-6 md:flex-row md:items-center md:justify-between">
+                      <div className="flex flex-col gap-4 border-b border-surface pb-6 md:flex-row md:items-center md:justify-between">
                         <div className="flex items-start gap-4">
-                          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#F6EBFF] text-[#A53DFF]">
+                          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary-tint text-[#A53DFF]">
                             <IconComponent iconName="building" iconSize={22} />
                           </span>
                           <div>
                             <div className="flex flex-wrap items-center gap-2.5">
-                              <h3 className="text-xl font-bold text-[#132238] sm:text-2xl">
+                              <h3 className="text-xl font-bold text-textPrimary sm:text-2xl">
                                 {job.company}
                               </h3>
                               {job.isCurrent && (
-                                <span className="rounded-full bg-[#EDD8FF] px-3 py-0.5 text-xs font-semibold text-[#8431CC]">
+                                <span className="rounded-full bg-primary-soft px-3 py-0.5 text-xs font-semibold text-primary-dark">
                                   Current
                                 </span>
                               )}
@@ -127,7 +124,7 @@ export default function Page() {
                           </div>
                         </div>
 
-                        <div className="flex items-center gap-2 rounded-lg bg-[#F8F9FB] px-4 py-2 text-sm font-semibold text-[#2B384C] md:shrink-0">
+                        <div className="flex items-center gap-2 rounded-lg bg-surface-light px-4 py-2 text-sm font-semibold text-navy-soft md:shrink-0">
                           <IconComponent
                             iconName="calendar"
                             iconSize={16}
@@ -137,7 +134,7 @@ export default function Page() {
                         </div>
                       </div>
 
-                      <p className="mt-6 text-base leading-relaxed text-[#556070]">
+                      <p className="mt-6 text-base leading-relaxed text-textSoecondary">
                         {job.summary}
                       </p>
 
@@ -145,9 +142,9 @@ export default function Page() {
                         {job.highlights.map((highlight) => (
                           <li
                             key={highlight}
-                            className="flex items-start gap-2.5 text-sm leading-relaxed text-[#2B384C]"
+                            className="flex items-start gap-2.5 text-sm leading-relaxed text-navy-soft"
                           >
-                            <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#F6EBFF]">
+                            <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary-tint">
                               <IconComponent
                                 iconName="check"
                                 iconSize={12}
@@ -159,12 +156,12 @@ export default function Page() {
                         ))}
                       </ul>
 
-                      <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-[#F0F1F3] pt-5">
+                      <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-surface pt-5">
                         <div className="flex flex-wrap gap-2">
                           {job.projectTitles.map((title) => (
                             <span
                               key={title}
-                              className="rounded-md bg-[#F0F1F3] px-2.5 py-1 text-xs font-semibold text-[#132238]"
+                              className="rounded-md bg-surface px-2.5 py-1 text-xs font-semibold text-textPrimary"
                             >
                               {title}
                             </span>
@@ -172,7 +169,7 @@ export default function Page() {
                         </div>
                         <a
                           href="#projects"
-                          className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#A53DFF] transition-colors hover:text-[#8431CC]"
+                          className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#A53DFF] transition-colors hover:text-primary-dark"
                         >
                           View projects
                           <IconComponent iconName="arrowRight" iconSize={15} />
@@ -189,7 +186,7 @@ export default function Page() {
           <ProjectsSection />
 
           {/* ======================== DARK NAVY CTA BAND ======================== */}
-          <section className="bg-[#132238] py-20 text-center text-white lg:py-24">
+          <section className="bg-textPrimary py-20 text-center text-white lg:py-24">
             <ScrollReveal className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
               <h2 className="text-3xl font-bold leading-tight tracking-tight sm:text-4xl lg:text-[42px]">
                 {CTA_BANNER.heading}
@@ -200,7 +197,7 @@ export default function Page() {
               <div className="mt-8">
                 <a
                   href={CTA_BANNER.buttonHref}
-                  className="inline-flex items-center gap-2.5 rounded-md bg-[#A53DFF] px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#8431CC] sm:text-base"
+                  className="inline-flex items-center gap-2.5 rounded-md bg-[#A53DFF] px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-primary-dark sm:text-base"
                 >
                   {CTA_BANNER.buttonLabel}
                   <IconComponent
@@ -214,7 +211,7 @@ export default function Page() {
           </section>
 
           {/* ======================== SKILLS ("What I Do" split layout) ======================== */}
-          <section id="skills" className="bg-[#F0F1F3] py-20 lg:py-28">
+          <section id="skills" className="bg-surface py-20 lg:py-28">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
               <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-14">
                 {/* Left sticky intro column */}
@@ -222,24 +219,24 @@ export default function Page() {
                   <p className="text-sm font-semibold uppercase tracking-widest text-[#A53DFF]">
                     Technical Stack
                   </p>
-                  <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#132238] sm:text-4xl lg:text-[44px]">
+                  <h2 className="mt-2 text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl lg:text-[44px]">
                     Skills &amp; Tools
                   </h2>
-                  <p className="mt-5 text-base leading-relaxed text-[#697484]">
+                  <p className="mt-5 text-base leading-relaxed text-muted">
                     Technologies I work with regularly to build responsive
                     front-end applications, secure .NET backends, scalable
                     databases, and real-time cloud integrations.
                   </p>
 
-                  <div className="mt-7 rounded-xl border border-[#E6E8EB] bg-white p-5">
-                    <p className="text-xs font-semibold uppercase tracking-wider text-[#87909D]">
+                  <div className="mt-7 rounded-xl border border-borderPrimary bg-white p-5">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-subtle">
                       Also used in summary &amp; projects
                     </p>
                     <div className="mt-3 flex flex-wrap gap-2">
                       {ADDITIONAL_TECHNOLOGIES.map((tech) => (
                         <span
                           key={tech}
-                          className="rounded-md bg-[#F6EBFF] px-2.5 py-1 text-xs font-medium text-[#8431CC]"
+                          className="rounded-md bg-primary-tint px-2.5 py-1 text-xs font-medium text-primary-dark"
                         >
                           {tech}
                         </span>
@@ -250,7 +247,7 @@ export default function Page() {
                   <div className="mt-8">
                     <a
                       href="#contact"
-                      className="inline-flex items-center gap-2 rounded-md bg-[#A53DFF] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#8431CC]"
+                      className="inline-flex items-center gap-2 rounded-md bg-[#A53DFF] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-primary-dark"
                     >
                       Say Hello!
                     </a>
@@ -261,21 +258,21 @@ export default function Page() {
                 <div className="space-y-4 lg:col-span-7">
                   {SKILL_GROUPS.map((group, idx) => (
                     <ScrollReveal key={group.category} delay={idx * 50}>
-                      <article className="group relative overflow-hidden rounded-xl border border-[#E6E8EB]/60 bg-white p-6 picto-soft-shadow transition-all hover:border-[#EDD8FF]">
+                      <article className="group relative overflow-hidden rounded-xl border border-borderPrimary/60 bg-white p-6 picto-soft-shadow transition-all hover:border-primary-soft">
                         <span
                           aria-hidden="true"
                           className="absolute bottom-0 left-0 top-0 w-1.5 bg-transparent transition-colors group-hover:bg-[#A53DFF]"
                         />
                         <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
                           <div className="flex items-start gap-4">
-                            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-[#F6EBFF] text-[#A53DFF] transition-colors group-hover:bg-[#A53DFF] group-hover:text-white">
+                            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-primary-tint text-[#A53DFF] transition-colors group-hover:bg-[#A53DFF] group-hover:text-white">
                               <IconComponent iconName={group.icon} iconSize={20} />
                             </span>
                             <div>
-                              <h3 className="text-lg font-semibold text-[#132238]">
+                              <h3 className="text-lg font-semibold text-textPrimary">
                                 {group.category}
                               </h3>
-                              <p className="mt-1 text-sm text-[#697484]">
+                              <p className="mt-1 text-sm text-muted">
                                 {group.description}
                               </p>
                             </div>
@@ -286,7 +283,7 @@ export default function Page() {
                           {group.items.map((skill) => (
                             <span
                               key={skill}
-                              className="rounded-lg border border-[#E6E8EB] bg-[#F8F9FB] px-3.5 py-1.5 text-sm font-medium text-[#132238] transition-colors group-hover:border-[#EDD8FF] group-hover:bg-[#F6EBFF]/50"
+                              className="rounded-lg border border-borderPrimary bg-surface-light px-3.5 py-1.5 text-sm font-medium text-textPrimary transition-colors group-hover:border-primary-soft group-hover:bg-primary-tint/50"
                             >
                               {skill}
                             </span>
@@ -307,7 +304,7 @@ export default function Page() {
                 <p className="text-sm font-semibold uppercase tracking-widest text-[#A53DFF]">
                   Academic Background
                 </p>
-                <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#132238] sm:text-4xl lg:text-[44px]">
+                <h2 className="mt-2 text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl lg:text-[44px]">
                   Education
                 </h2>
               </ScrollReveal>
@@ -315,22 +312,22 @@ export default function Page() {
               <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
                 {EDUCATION.map((edu, idx) => (
                   <ScrollReveal key={edu.id} delay={idx * 70}>
-                    <article className="flex h-full flex-col rounded-xl border border-[#E6E8EB] bg-white p-7 picto-hover-shadow">
+                    <article className="flex h-full flex-col rounded-xl border border-borderPrimary bg-white p-7 picto-hover-shadow">
                       <div className="flex items-center justify-between gap-3">
-                        <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#EDD8FF]/70 text-[#A53DFF]">
+                        <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary-soft/70 text-[#A53DFF]">
                           <IconComponent iconName={edu.icon} iconSize={24} />
                         </span>
-                        <span className="rounded-full bg-[#F6EBFF] px-3.5 py-1 text-sm font-bold text-[#8431CC]">
+                        <span className="rounded-full bg-primary-tint px-3.5 py-1 text-sm font-bold text-primary-dark">
                           {edu.score}
                         </span>
                       </div>
-                      <p className="mt-5 text-xs font-semibold uppercase tracking-wider text-[#87909D]">
+                      <p className="mt-5 text-xs font-semibold uppercase tracking-wider text-subtle">
                         {edu.level}
                       </p>
-                      <h3 className="mt-1.5 text-lg font-bold leading-snug text-[#132238]">
+                      <h3 className="mt-1.5 text-lg font-bold leading-snug text-textPrimary">
                         {edu.degree}
                       </h3>
-                      <p className="mt-2 text-sm font-medium text-[#556070]">
+                      <p className="mt-2 text-sm font-medium text-textSoecondary">
                         {edu.institution}
                       </p>
                     </article>

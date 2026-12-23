@@ -3,7 +3,7 @@ import IconComponent from "@/components/IconComponent";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#132238] pb-12 pt-40 text-white lg:pt-44">
+    <footer className="bg-textPrimary pb-12 pt-40 text-white lg:pt-44">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-center justify-between gap-8 lg:flex-row">
           {/* Brand */}

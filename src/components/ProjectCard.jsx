@@ -105,21 +105,21 @@ export default function ProjectCard({ project, onSelect }) {
   const extraCount = project.technologies.length - visibleTech.length;
 
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-[#E6E8EB] bg-white picto-hover-shadow">
+    <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-borderPrimary bg-white picto-hover-shadow">
       <ProjectVisualPreview project={project} />
 
       <div className="flex flex-1 flex-col p-6">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <span className="text-xs font-medium uppercase tracking-wider text-[#87909D]">
+          <span className="text-xs font-medium uppercase tracking-wider text-subtle">
             {project.category}
           </span>
-          <span className="inline-flex items-center gap-1 rounded-full bg-[#F6EBFF] px-2.5 py-0.5 text-xs font-medium text-[#8431CC]">
+          <span className="inline-flex items-center gap-1 rounded-full bg-primary-tint px-2.5 py-0.5 text-xs font-medium text-primary-dark">
             <IconComponent iconName="users" iconSize={12} iconColor="#8431CC" />
             Team of {project.teamSize}
           </span>
         </div>
 
-        <h3 className="mt-2.5 text-lg font-semibold leading-snug text-[#132238]">
+        <h3 className="mt-2.5 text-lg font-semibold leading-snug text-textPrimary">
           {project.title}
         </h3>
 
@@ -127,7 +127,7 @@ export default function ProjectCard({ project, onSelect }) {
           {project.subtitle}
         </p>
 
-        <p className="mt-3 flex-1 text-sm leading-relaxed text-[#556070]">
+        <p className="mt-3 flex-1 text-sm leading-relaxed text-textSoecondary">
           {project.summary}
         </p>
 
@@ -135,13 +135,13 @@ export default function ProjectCard({ project, onSelect }) {
           {visibleTech.map((tech) => (
             <span
               key={tech}
-              className="rounded-md bg-[#F0F1F3] px-2.5 py-1 text-xs font-medium text-[#2B384C]"
+              className="rounded-md bg-surface px-2.5 py-1 text-xs font-medium text-navy-soft"
             >
               {tech}
             </span>
           ))}
           {extraCount > 0 && (
-            <span className="rounded-md bg-[#F0F1F3] px-2.5 py-1 text-xs font-medium text-[#697484]">
+            <span className="rounded-md bg-surface px-2.5 py-1 text-xs font-medium text-muted">
               +{extraCount}
             </span>
           )}
@@ -151,7 +151,7 @@ export default function ProjectCard({ project, onSelect }) {
           <button
             type="button"
             onClick={() => onSelect(project)}
-            className="inline-flex items-center gap-2 rounded-md border border-[#E6E8EB] bg-white px-4 py-2.5 text-sm font-semibold text-[#132238] transition-colors hover:border-[#A53DFF] hover:bg-[#F6EBFF] hover:text-[#8431CC]"
+            className="inline-flex items-center gap-2 rounded-md border border-borderPrimary bg-white px-4 py-2.5 text-sm font-semibold text-textPrimary transition-colors hover:border-[#A53DFF] hover:bg-primary-tint hover:text-primary-dark"
           >
             Case Study
             <IconComponent

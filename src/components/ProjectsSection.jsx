@@ -21,10 +21,10 @@ export default function ProjectsSection() {
           <p className="text-sm font-semibold uppercase tracking-widest text-[#A53DFF]">
             Selected Work
           </p>
-          <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#132238] sm:text-4xl lg:text-[44px]">
+          <h2 className="mt-2 text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl lg:text-[44px]">
             Portfolio
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-[#697484]">
+          <p className="mt-4 text-base leading-relaxed text-muted">
             A collection of production applications delivered across Tangent
             Cloud and Sigma4Solutions — spanning telehealth, e-commerce,
             healthcare, analytics, and workflow automation.
@@ -54,7 +54,7 @@ export default function ProjectsSection() {
                 className={`inline-flex items-center gap-2 rounded-full px-5 py-2 text-sm font-semibold transition-all ${
                   isActive
                     ? "bg-[#A53DFF] text-white shadow-md shadow-[#A53DFF]/25"
-                    : "border border-[#E6E8EB] bg-white text-[#556070] hover:border-[#A53DFF] hover:text-[#A53DFF]"
+                    : "border border-borderPrimary bg-white text-textSoecondary hover:border-[#A53DFF] hover:text-[#A53DFF]"
                 }`}
               >
                 {category}
@@ -62,7 +62,7 @@ export default function ProjectsSection() {
                   className={`rounded-full px-2 py-0.5 text-xs ${
                     isActive
                       ? "bg-white/20 text-white"
-                      : "bg-[#F0F1F3] text-[#697484]"
+                      : "bg-surface text-muted"
                   }`}
                 >
                   {count}
