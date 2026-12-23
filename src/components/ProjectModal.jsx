@@ -153,7 +153,7 @@ export default function ProjectModal({ project, onClose }) {
             <button
               type="button"
               onClick={onClose}
-              className="rounded-md bg-[#A53DFF] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-primary-dark"
+              className="rounded-md bg-primary px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-primary-dark"
             >
               Close Details
             </button>

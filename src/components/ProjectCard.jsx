@@ -123,7 +123,7 @@ export default function ProjectCard({ project, onSelect }) {
           {project.title}
         </h3>
 
-        <p className="mt-1 text-xs font-medium text-[#A53DFF]">
+        <p className="mt-1 text-xs font-medium text-primary">
           {project.subtitle}
         </p>
 
@@ -151,7 +151,7 @@ export default function ProjectCard({ project, onSelect }) {
           <button
             type="button"
             onClick={() => onSelect(project)}
-            className="inline-flex items-center gap-2 rounded-md border border-borderPrimary bg-white px-4 py-2.5 text-sm font-semibold text-textPrimary transition-colors hover:border-[#A53DFF] hover:bg-primary-tint hover:text-primary-dark"
+            className="inline-flex items-center gap-2 rounded-md border border-borderPrimary bg-white px-4 py-2.5 text-sm font-semibold text-textPrimary transition-colors hover:border-primary hover:bg-primary-tint hover:text-primary-dark"
           >
             Case Study
             <IconComponent

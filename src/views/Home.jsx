@@ -28,6 +28,9 @@ export default function Home() {
                             <p className="mt-6 max-w-2xl leading-relaxed text-textSoecondary text-base sm:text-lg">
                                 {PROFILE.summary}
                             </p>
+                            <div className="flex lg:hidden justify-center mt-6">
+                                <ProfileCard />
+                            </div>
                             <div className="mt-8 flex flex-wrap items-center justify-center sm:justify-normal gap-4">
                                 <Button btnType={'primary'} btnName={"Say Hello!"} btnDesign={'w-80 sm:w-50 normalButton lg:text-base px-7 py-3.5'}
                                     iconSide={"right"} iconName={"arrowRight"} iconSize={18} onConfirm={() => goPage("contact")} />
@@ -41,7 +44,7 @@ export default function Home() {
                             </div>
                         </div>
 
-                        <div className="flex justify-center lg:col-span-5 lg:justify-end">
+                        <div className="hidden lg:flex justify-center lg:col-span-5 lg:justify-end">
                             <ProfileCard />
                         </div>
                     </div>

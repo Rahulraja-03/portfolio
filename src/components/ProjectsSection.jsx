@@ -18,7 +18,7 @@ export default function ProjectsSection() {
     <section id="projects" className="bg-white py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-widest text-[#A53DFF]">
+          <p className="text-sm font-semibold uppercase tracking-widest text-primary">
             Selected Work
           </p>
           <h2 className="mt-2 text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl lg:text-[44px]">
@@ -53,8 +53,8 @@ export default function ProjectsSection() {
                 onClick={() => setActiveCategory(category)}
                 className={`inline-flex items-center gap-2 rounded-full px-5 py-2 text-sm font-semibold transition-all ${
                   isActive
-                    ? "bg-[#A53DFF] text-white shadow-md shadow-[#A53DFF]/25"
-                    : "border border-borderPrimary bg-white text-textSoecondary hover:border-[#A53DFF] hover:text-[#A53DFF]"
+                    ? "bg-primary text-white shadow-md shadow-primary/25"
+                    : "border border-borderPrimary bg-white text-textSoecondary hover:border-primary hover:text-primary"
                 }`}
               >
                 {category}

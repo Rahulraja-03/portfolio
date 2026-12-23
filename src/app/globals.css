@@ -17,7 +17,9 @@
   --color-navy-soft: #2b384c;
   --color-subtle: #87909d;
   --color-surface-light: #f8f9fb;
-  
+  --color-textTertiary: #A5ACB5;
+  --color-textQuaternary: #CBD5E1;
+  --color-textQuinary: #94A3B8;
 }
 
 :root {

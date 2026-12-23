@@ -85,7 +85,7 @@ export default function ContactSection() {
                   href={`mailto:${PROFILE.email}`}
                   className="flex min-w-0 flex-1 items-center gap-4"
                 >
-                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary-soft text-[#A53DFF] transition-colors">
+                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary-soft text-primary transition-colors">
                     <IconComponent iconName="mail" iconSize={22} />
                   </span>
                   <div className="min-w-0">
@@ -101,7 +101,7 @@ export default function ContactSection() {
                   type="button"
                   onClick={() => handleCopy(PROFILE.email, "email")}
                   aria-label="Copy email address"
-                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-borderPrimary bg-white text-textSoecondary transition-colors hover:border-[#A53DFF] hover:text-[#A53DFF]"
+                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-borderPrimary bg-white text-textSoecondary transition-colors hover:border-primary hover:text-primary"
                 >
                   <IconComponent
                     iconName={copiedField === "email" ? "check" : "copy"}
@@ -116,7 +116,7 @@ export default function ContactSection() {
                   href={PROFILE.phoneHref}
                   className="flex min-w-0 flex-1 items-center gap-4"
                 >
-                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary-soft text-[#A53DFF]">
+                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary-soft text-primary">
                     <IconComponent iconName="phone" iconSize={22} />
                   </span>
                   <div className="min-w-0">
@@ -132,7 +132,7 @@ export default function ContactSection() {
                   type="button"
                   onClick={() => handleCopy(PROFILE.phone, "phone")}
                   aria-label="Copy phone number"
-                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-borderPrimary bg-white text-textSoecondary transition-colors hover:border-[#A53DFF] hover:text-[#A53DFF]"
+                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-borderPrimary bg-white text-textSoecondary transition-colors hover:border-primary hover:text-primary"
                 >
                   <IconComponent
                     iconName={copiedField === "phone" ? "check" : "copy"}
@@ -147,7 +147,7 @@ export default function ContactSection() {
                 download={PROFILE.resumeFileName}
                 className="flex items-center gap-4 rounded-xl border border-transparent bg-surface-light p-4 transition-all hover:border-borderPrimary hover:bg-white hover:shadow-md"
               >
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary-soft text-[#A53DFF]">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary-soft text-primary">
                   <IconComponent iconName="download" iconSize={22} />
                 </span>
                 <div>
@@ -178,7 +178,7 @@ export default function ContactSection() {
                     htmlFor="contact-name"
                     className="block text-sm font-medium text-navy-soft"
                   >
-                    Name <span className="text-[#A53DFF]">*</span>
+                    Name <span className="text-primary">*</span>
                   </label>
                   <input
                     id="contact-name"
@@ -188,7 +188,7 @@ export default function ContactSection() {
                     value={formData.name}
                     onChange={handleChange}
                     placeholder="Your name"
-                    className="mt-1.5 w-full border-0 border-b-2 border-borderPrimary bg-transparent px-0 py-2.5 text-sm text-textPrimary placeholder:text-subtle transition-colors focus:border-[#A53DFF] focus:outline-none"
+                    className="mt-1.5 w-full border-0 border-b-2 border-borderPrimary bg-transparent px-0 py-2.5 text-sm text-textPrimary placeholder:text-subtle transition-colors focus:border-primary focus:outline-none"
                   />
                 </div>
 
@@ -197,7 +197,7 @@ export default function ContactSection() {
                     htmlFor="contact-email"
                     className="block text-sm font-medium text-navy-soft"
                   >
-                    Email <span className="text-[#A53DFF]">*</span>
+                    Email <span className="text-primary">*</span>
                   </label>
                   <input
                     id="contact-email"
@@ -207,7 +207,7 @@ export default function ContactSection() {
                     value={formData.email}
                     onChange={handleChange}
                     placeholder="you@example.com"
-                    className="mt-1.5 w-full border-0 border-b-2 border-borderPrimary bg-transparent px-0 py-2.5 text-sm text-textPrimary placeholder:text-subtle transition-colors focus:border-[#A53DFF] focus:outline-none"
+                    className="mt-1.5 w-full border-0 border-b-2 border-borderPrimary bg-transparent px-0 py-2.5 text-sm text-textPrimary placeholder:text-subtle transition-colors focus:border-primary focus:outline-none"
                   />
                 </div>
               </div>
@@ -226,7 +226,7 @@ export default function ContactSection() {
                   value={formData.subject}
                   onChange={handleChange}
                   placeholder="Project discussion, role opportunity, etc."
-                  className="mt-1.5 w-full border-0 border-b-2 border-borderPrimary bg-transparent px-0 py-2.5 text-sm text-textPrimary placeholder:text-subtle transition-colors focus:border-[#A53DFF] focus:outline-none"
+                  className="mt-1.5 w-full border-0 border-b-2 border-borderPrimary bg-transparent px-0 py-2.5 text-sm text-textPrimary placeholder:text-subtle transition-colors focus:border-primary focus:outline-none"
                 />
               </div>
 
@@ -235,7 +235,7 @@ export default function ContactSection() {
                   htmlFor="contact-message"
                   className="block text-sm font-medium text-navy-soft"
                 >
-                  Message <span className="text-[#A53DFF]">*</span>
+                  Message <span className="text-primary">*</span>
                 </label>
                 <textarea
                   id="contact-message"
@@ -245,7 +245,7 @@ export default function ContactSection() {
                   value={formData.message}
                   onChange={handleChange}
                   placeholder="Tell me a bit about your project or role..."
-                  className="mt-1.5 w-full resize-none border-0 border-b-2 border-borderPrimary bg-transparent px-0 py-2.5 text-sm text-textPrimary placeholder:text-subtle transition-colors focus:border-[#A53DFF] focus:outline-none"
+                  className="mt-1.5 w-full resize-none border-0 border-b-2 border-borderPrimary bg-transparent px-0 py-2.5 text-sm text-textPrimary placeholder:text-subtle transition-colors focus:border-primary focus:outline-none"
                 />
               </div>
 
@@ -272,7 +272,7 @@ export default function ContactSection() {
               <div className="pt-2">
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-2.5 rounded-md bg-[#A53DFF] px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-[#A53DFF]/25 transition-colors hover:bg-primary-dark"
+                  className="inline-flex items-center gap-2.5 rounded-md bg-primary px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-primary/25 transition-colors hover:bg-primary-dark"
                 >
                   Submit
                   <IconComponent iconName="send" iconSize={16} iconColor="#FFFFFF" />

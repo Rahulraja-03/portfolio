@@ -7,13 +7,14 @@ import { goPage, handleDownloadCV } from "@/utils/sharedService";
 
 export default function About() {
     return (
-        <section
-            id="about"
-            className="relative z-10 bg-transparent mt-14 lg:mt-20"
-        >
+        <section id="about" className="relative z-10 bg-transparent mt-14 lg:mt-20">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <ScrollReveal>
                     <div className="grid grid-cols-1 items-center gap-10 rounded-2xl border border-borderPrimary/80 bg-white p-6 card-shadow sm:p-10 lg:grid-cols-12 lg:gap-14 lg:p-16">
+                        <div className="lg:hidden block mt-2">
+                            <p className="title">About Me</p>
+                            <h2 className="subtitle">{PROFILE.aboutHeading}</h2>
+                        </div>
                         <div className="flex flex-col items-center lg:col-span-5">
                             <div className="relative w-full max-w-[320px] rounded-xl bg-surface p-5 pb-12">
                                 <ProfileCard isDetail={false} />
@@ -30,12 +31,11 @@ export default function About() {
                             </div>
                         </div>
 
-                        {/* Right bio */}
                         <div className="pt-4 lg:col-span-7 lg:pt-0">
-                            <p className="title">About Me</p>
-                            <h2 className="mt-2 subtitle">{PROFILE.aboutHeading}</h2>
+                            <p className="title hidden lg:flex">About Me</p>
+                            <h2 className="mt-2 subtitle hidden lg:flex">{PROFILE.aboutHeading}</h2>
 
-                            <div className="mt-5 content">
+                            <div className="mt-2 lg:mt-5 content">
                                 {PROFILE.aboutParagraphs.map((paragraph) => (
                                     <p key={paragraph}>{paragraph}</p>
                                 ))}

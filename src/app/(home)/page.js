@@ -17,6 +17,7 @@ import ContactSection from "@/components/ContactSection";
 import ScrollReveal from "@/components/ScrollReveal";
 import Home from "@/views/Home";
 import About from "@/views/About";
+import Process from "@/views/Process";
 
 export default function Page() {
   return (
@@ -26,60 +27,13 @@ export default function Page() {
           <Navbar />
           <Home />
           <About />
-
-          {/* ======================== WORK PROCESS (2x2 staggered grid) ======================== */}
-          <section
-            id="process"
-            className="-mt-16 bg-surface pb-20 pt-36 lg:-mt-20 lg:pb-28 lg:pt-44"
-          >
-            <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-              <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
-                {/* Left description */}
-                <ScrollReveal className="lg:col-span-5">
-                  <p className="text-sm font-semibold uppercase tracking-widest text-[#A53DFF]">
-                    Core Capabilities
-                  </p>
-                  <h2 className="mt-2 text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl lg:text-[44px]">
-                    {PROCESS_SECTION.heading}
-                  </h2>
-                  <div className="mt-5 space-y-4 text-base leading-relaxed text-muted">
-                    {PROCESS_SECTION.paragraphs.map((text) => (
-                      <p key={text}>{text}</p>
-                    ))}
-                  </div>
-                </ScrollReveal>
-
-                {/* Right staggered 2x2 cards */}
-                <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:col-span-7">
-                  {PROCESS_SECTION.steps.map((item, idx) => (
-                    <ScrollReveal
-                      key={item.title}
-                      delay={idx * 70}
-                      className={idx % 2 === 1 ? "sm:mt-8" : ""}
-                    >
-                      <article className="group h-full rounded-xl bg-white p-7 picto-soft-shadow transition-all hover:-translate-y-1">
-                        <div className="flex h-14 w-14 items-center justify-center rounded-lg bg-primary-soft/70 text-[#A53DFF] transition-colors group-hover:bg-[#A53DFF] group-hover:text-white">
-                          <IconComponent iconName={item.icon} iconSize={26} />
-                        </div>
-                        <h3 className="mt-6 text-lg font-semibold text-textPrimary">
-                          {item.step}. {item.title}
-                        </h3>
-                        <p className="mt-2.5 text-sm leading-relaxed text-textSoecondary">
-                          {item.description}
-                        </p>
-                      </article>
-                    </ScrollReveal>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </section>
+          <Process />
 
           {/* ======================== EXPERIENCE TIMELINE ======================== */}
           <section id="experience" className="bg-surface-light py-20 lg:py-28">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
               <ScrollReveal className="mx-auto max-w-2xl text-center">
-                <p className="text-sm font-semibold uppercase tracking-widest text-[#A53DFF]">
+                <p className="text-sm font-semibold uppercase tracking-widest text-primary">
                   Career Journey
                 </p>
                 <h2 className="mt-2 text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl lg:text-[44px]">
@@ -98,13 +52,13 @@ export default function Page() {
                       {/* Left purple accent stripe */}
                       <span
                         aria-hidden="true"
-                        className={`absolute bottom-0 left-0 top-0 w-1.5 ${job.isCurrent ? "bg-[#A53DFF]" : "bg-primary-soft"
+                        className={`absolute bottom-0 left-0 top-0 w-1.5 ${job.isCurrent ? "bg-primary" : "bg-primary-soft"
                           }`}
                       />
 
                       <div className="flex flex-col gap-4 border-b border-surface pb-6 md:flex-row md:items-center md:justify-between">
                         <div className="flex items-start gap-4">
-                          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary-tint text-[#A53DFF]">
+                          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary-tint text-primary">
                             <IconComponent iconName="building" iconSize={22} />
                           </span>
                           <div>
@@ -118,7 +72,7 @@ export default function Page() {
                                 </span>
                               )}
                             </div>
-                            <p className="mt-1 text-base font-medium text-[#A53DFF]">
+                            <p className="mt-1 text-base font-medium text-primary">
                               {job.role}
                             </p>
                           </div>
@@ -169,7 +123,7 @@ export default function Page() {
                         </div>
                         <a
                           href="#projects"
-                          className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#A53DFF] transition-colors hover:text-primary-dark"
+                          className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary transition-colors hover:text-primary-dark"
                         >
                           View projects
                           <IconComponent iconName="arrowRight" iconSize={15} />
@@ -191,13 +145,13 @@ export default function Page() {
               <h2 className="text-3xl font-bold leading-tight tracking-tight sm:text-4xl lg:text-[42px]">
                 {CTA_BANNER.heading}
               </h2>
-              <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-[#A5ACB5]">
+              <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-textTertiary">
                 {CTA_BANNER.description}
               </p>
               <div className="mt-8">
                 <a
                   href={CTA_BANNER.buttonHref}
-                  className="inline-flex items-center gap-2.5 rounded-md bg-[#A53DFF] px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-primary-dark sm:text-base"
+                  className="inline-flex items-center gap-2.5 rounded-md bg-primary px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-primary-dark sm:text-base"
                 >
                   {CTA_BANNER.buttonLabel}
                   <IconComponent
@@ -216,7 +170,7 @@ export default function Page() {
               <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-14">
                 {/* Left sticky intro column */}
                 <ScrollReveal className="lg:sticky lg:top-28 lg:col-span-5">
-                  <p className="text-sm font-semibold uppercase tracking-widest text-[#A53DFF]">
+                  <p className="text-sm font-semibold uppercase tracking-widest text-primary">
                     Technical Stack
                   </p>
                   <h2 className="mt-2 text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl lg:text-[44px]">
@@ -247,7 +201,7 @@ export default function Page() {
                   <div className="mt-8">
                     <a
                       href="#contact"
-                      className="inline-flex items-center gap-2 rounded-md bg-[#A53DFF] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-primary-dark"
+                      className="inline-flex items-center gap-2 rounded-md bg-primary px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-primary-dark"
                     >
                       Say Hello!
                     </a>
@@ -261,11 +215,11 @@ export default function Page() {
                       <article className="group relative overflow-hidden rounded-xl border border-borderPrimary/60 bg-white p-6 picto-soft-shadow transition-all hover:border-primary-soft">
                         <span
                           aria-hidden="true"
-                          className="absolute bottom-0 left-0 top-0 w-1.5 bg-transparent transition-colors group-hover:bg-[#A53DFF]"
+                          className="absolute bottom-0 left-0 top-0 w-1.5 bg-transparent transition-colors group-hover:bg-primary"
                         />
                         <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
                           <div className="flex items-start gap-4">
-                            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-primary-tint text-[#A53DFF] transition-colors group-hover:bg-[#A53DFF] group-hover:text-white">
+                            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-primary-tint text-primary transition-colors group-hover:bg-primary group-hover:text-white">
                               <IconComponent iconName={group.icon} iconSize={20} />
                             </span>
                             <div>
@@ -301,7 +255,7 @@ export default function Page() {
           <section id="education" className="bg-white py-20 lg:py-24">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
               <ScrollReveal className="mx-auto max-w-2xl text-center">
-                <p className="text-sm font-semibold uppercase tracking-widest text-[#A53DFF]">
+                <p className="text-sm font-semibold uppercase tracking-widest text-primary">
                   Academic Background
                 </p>
                 <h2 className="mt-2 text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl lg:text-[44px]">
@@ -314,7 +268,7 @@ export default function Page() {
                   <ScrollReveal key={edu.id} delay={idx * 70}>
                     <article className="flex h-full flex-col rounded-xl border border-borderPrimary bg-white p-7 picto-hover-shadow">
                       <div className="flex items-center justify-between gap-3">
-                        <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary-soft/70 text-[#A53DFF]">
+                        <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary-soft/70 text-primary">
                           <IconComponent iconName={edu.icon} iconSize={24} />
                         </span>
                         <span className="rounded-full bg-primary-tint px-3.5 py-1 text-sm font-bold text-primary-dark">
