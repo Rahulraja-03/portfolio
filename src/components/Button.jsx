@@ -1,3 +1,4 @@
+'use client'
 import IconComponent from "./IconComponent";
 
 export default function Button({
@@ -37,6 +38,10 @@ export default function Button({
             type = "text-sm font-semibold text-primary transition-colors hover:text-primary-dark";
             break;
 
+        case "glass-btn":
+            type = "text-sm font-semibold bg-white/15 text-white transition-colors hover:bg-white/25"
+            break;
+            
         default:
             type = 'text-sm font-semibold text-primary transition-colors hover:text-primary-dark';
             break;

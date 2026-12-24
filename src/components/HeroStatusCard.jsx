@@ -4,7 +4,7 @@ export default function HeroStatusCard({label, value}) {
             <p className="text-2xl font-bold text-textPrimary sm:text-3xl">
                 {value}
             </p>
-            <p className="mt-1 text-xs font-medium text-textSoecondary sm:text-sm">
+            <p className="mt-1 text-xs font-medium text-textSecondary sm:text-sm">
                 {label}
             </p>
         </div>

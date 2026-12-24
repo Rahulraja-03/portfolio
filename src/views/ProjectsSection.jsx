@@ -43,9 +43,10 @@ export default function ProjectsSection() {
 
         {/* Projects grid */}
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {filteredProjects.map((project) => (
+          {filteredProjects.map((project, idx) => (
             <ProjectCard
               key={project.id}
+              idx={idx}
               project={project}
               onSelect={setSelectedProject}
             />

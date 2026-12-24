@@ -25,7 +25,7 @@ export default function Home() {
                                 <span className="block">{PROFILE.fullName}</span>
                             </h1>
 
-                            <p className="mt-6 max-w-2xl leading-relaxed text-textSoecondary text-base sm:text-lg">
+                            <p className="mt-6 max-w-2xl leading-relaxed text-textSecondary text-base sm:text-lg">
                                 {PROFILE.summary}
                             </p>
                             <div className="flex lg:hidden justify-center mt-6">

@@ -9,7 +9,7 @@ export default function ProcessCard({icon, step, title, description}) {
             <h3 className="mt-6 text-lg font-semibold text-textPrimary">
                 {step}. {title}
             </h3>
-            <p className="mt-2.5 text-sm leading-relaxed text-textSoecondary">
+            <p className="mt-2.5 text-sm leading-relaxed text-textSecondary">
                 {description}
             </p>
         </article>

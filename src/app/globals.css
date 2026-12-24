@@ -11,7 +11,7 @@
   --color-secondary: #333333;
   --color-borderPrimary: #e6e8eb;
   --color-textPrimary: #132238;
-  --color-textSoecondary: #556070;
+  --color-textSecondary: #556070;
   --color-muted: #697484;
   --color-surface: #f0f1f3;
   --color-navy-soft: #2b384c;
@@ -153,5 +153,26 @@ body {
 }
 
 .content{
-  @apply space-y-4 text-base leading-relaxed text-textSoecondary;
+  @apply space-y-4 text-base leading-relaxed text-textSecondary;
+}
+
+.scrollbardesign{
+  @apply scrollbar-auto overflow-auto scroll-smooth;
+}
+
+.scrollbardesign::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scrollbardesign::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbardesign::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.scrollbardesign::-webkit-scrollbar-thumb:hover {
+  background: #555;
 }

@@ -35,7 +35,7 @@ export default function ExperienceCard(
                 </div>
             </div>
 
-            <p className="mt-6 text-base leading-relaxed text-textSoecondary">{summary}</p>
+            <p className="mt-6 text-base leading-relaxed text-textSecondary">{summary}</p>
 
             <ul className="mt-5 grid grid-cols-1 gap-3 md:grid-cols-2">
                 {highlights?.map((highlight) => (

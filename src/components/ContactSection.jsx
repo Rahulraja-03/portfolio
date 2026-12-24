@@ -101,7 +101,7 @@ export default function ContactSection() {
                   type="button"
                   onClick={() => handleCopy(PROFILE.email, "email")}
                   aria-label="Copy email address"
-                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-borderPrimary bg-white text-textSoecondary transition-colors hover:border-primary hover:text-primary"
+                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-borderPrimary bg-white text-textSecondary transition-colors hover:border-primary hover:text-primary"
                 >
                   <IconComponent
                     iconName={copiedField === "email" ? "check" : "copy"}
@@ -132,7 +132,7 @@ export default function ContactSection() {
                   type="button"
                   onClick={() => handleCopy(PROFILE.phone, "phone")}
                   aria-label="Copy phone number"
-                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-borderPrimary bg-white text-textSoecondary transition-colors hover:border-primary hover:text-primary"
+                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-borderPrimary bg-white text-textSecondary transition-colors hover:border-primary hover:text-primary"
                 >
                   <IconComponent
                     iconName={copiedField === "phone" ? "check" : "copy"}

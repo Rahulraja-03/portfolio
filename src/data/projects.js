@@ -1,8 +1,3 @@
-/**
- * Portfolio projects transcribed faithfully from Rahulraja_resume.pdf.
- * Categories drive the filter pills in the Projects section.
- */
-
 export const PROJECT_CATEGORIES = ["All", "Full Stack", "Backend", "Front-End"];
 
 export const PROJECTS = [
@@ -17,8 +12,6 @@ export const PROJECTS = [
     role: "Full Stack Developer",
     teamSize: 4,
     visualType: "video",
-    accentFrom: "#a53dff",
-    accentTo: "#5f27cd",
     summary:
       "Telehealth doctor-patient video consultation app featuring dynamic audio/video track recording, cloud storage, and session controls.",
     highlights: [
@@ -46,8 +39,6 @@ export const PROJECTS = [
     role: "Full Stack Developer",
     teamSize: 4,
     visualType: "commerce",
-    accentFrom: "#6c5ce7",
-    accentTo: "#a53dff",
     summary:
       "Modern e-commerce platform covering product listings, shopping cart, order management, and secure .NET REST APIs with user authentication.",
     highlights: [
@@ -73,8 +64,6 @@ export const PROJECTS = [
     role: "Front-End Developer",
     teamSize: 3,
     visualType: "qr",
-    accentFrom: "#132238",
-    accentTo: "#3f37c9",
     summary:
       "Responsive React interface allowing customers to scan and quickly access store outlets' social media profiles backed by MongoDB.",
     highlights: [
@@ -94,8 +83,6 @@ export const PROJECTS = [
     role: "Full Stack Developer",
     teamSize: 5,
     visualType: "healthcare",
-    accentFrom: "#0f4c5c",
-    accentTo: "#2b6cb0",
     summary:
       "Healthcare platform enabling secure interactions between patients and professionals with structured SQL Server appointment and provider records.",
     highlights: [
@@ -121,8 +108,6 @@ export const PROJECTS = [
     role: "Full Stack Developer",
     teamSize: 2,
     visualType: "events",
-    accentFrom: "#8431cc",
-    accentTo: "#d63384",
     summary:
       "Comprehensive platform for event scheduling, rental inventory tracking, online booking, and real-time notifications.",
     highlights: [
@@ -149,8 +134,6 @@ export const PROJECTS = [
     role: "Backend Developer",
     teamSize: 2,
     visualType: "analytics",
-    accentFrom: "#0b6e4f",
-    accentTo: "#21a179",
     summary:
       "Secure ASP.NET backend APIs and dynamic MySQL database architecture supporting real-time energy tracking and analytics reporting.",
     highlights: [
@@ -170,8 +153,6 @@ export const PROJECTS = [
     role: "Full Stack Developer",
     teamSize: 2,
     visualType: "sheets",
-    accentFrom: "#2b384c",
-    accentTo: "#a53dff",
     summary:
       "Multi-shop bulk product onboarding workflow integrating Google Sheets and Excel extraction via Google APIs.",
     highlights: [
@@ -191,8 +172,6 @@ export const PROJECTS = [
     role: "Full Stack Developer",
     teamSize: 3,
     visualType: "adminCommerce",
-    accentFrom: "#4338ca",
-    accentTo: "#7c3aed",
     summary:
       "End-to-end e-commerce storefront with search, filtering, cart, and payment integration, plus a role-based Admin and Super Admin panel.",
     highlights: [
@@ -202,4 +181,28 @@ export const PROJECTS = [
     ],
     technologies: ["Angular", "Bootstrap", "ASP.NET", "C#", "MongoDB"],
   },
+];
+
+export const VISUAL_ICON_MAP = {
+  video: "video",
+  commerce: "shoppingBag",
+  qr: "qrCode",
+  healthcare: "heartPulse",
+  events: "calendar",
+  analytics: "barChart",
+  sheets: "table",
+  adminCommerce: "shield",
+};
+
+export const CARD_BG_COLORS = [
+  { accentFrom: "#a53dff", accentTo: "#5f27cd" },
+  { accentFrom: "#6c5ce7", accentTo: "#a53dff" },
+  { accentFrom: "#132238", accentTo: "#3f37c9" },
+  { accentFrom: "#0f4c5c", accentTo: "#2b6cb0" },
+  { accentFrom: "#8431cc", accentTo: "#d63384" },
+  { accentFrom: "#0b6e4f", accentTo: "#21a179" },
+  { accentFrom: "#2b384c", accentTo: "#a53dff" },
+  { accentFrom: "#4338ca", accentTo: "#7c3aed" },
+  { accentFrom: "#0891b2", accentTo: "#1d4ed8" },
+  { accentFrom: "#e11d48", accentTo: "#ea580c" }
 ];

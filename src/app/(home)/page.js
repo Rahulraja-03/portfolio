@@ -173,7 +173,7 @@ export default function Page() {
                       <h3 className="mt-1.5 text-lg font-bold leading-snug text-textPrimary">
                         {edu.degree}
                       </h3>
-                      <p className="mt-2 text-sm font-medium text-textSoecondary">
+                      <p className="mt-2 text-sm font-medium text-textSecondary">
                         {edu.institution}
                       </p>
                     </article>
