@@ -1,8 +1,26 @@
 import { PROFILE } from "@/data/profile";
 
 export const goPage = (link) => {
-    document.getElementById(link)?.scrollIntoView({
-        behavior: "smooth"
+    const prefersReducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+    const behavior = prefersReducedMotion ? "auto" : "smooth";
+
+    if (link === "home") {
+        window.scrollTo({ top: 0, behavior });
+        return;
+    }
+
+    const target = document.getElementById(link);
+    if (!target) return;
+
+    const headerHeight = document.querySelector("header")?.offsetHeight ?? 80;
+    const top =
+        target.getBoundingClientRect().top + window.scrollY - headerHeight - 8;
+
+    window.scrollTo({
+        top: Math.max(0, top),
+        behavior,
     });
 };
 

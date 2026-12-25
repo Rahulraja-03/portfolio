@@ -19,8 +19,8 @@ export default function Navbar() {
   }, []);
 
   const handleLinkClick = (link) => {
-    goPage(link);
     setMenuOpen(false);
+    goPage(link);
   };
 
 
@@ -53,7 +53,7 @@ export default function Navbar() {
       {/* Mobile slide-down menu */}
       {menuOpen && (
         <nav id="mobile-navigation" aria-label="Mobile navigation"
-          className="border-t border-borderPrimary bg-white px-4 pb-5 pt-3 shadow-lg lg:hidden">
+          className="absolute inset-x-0 top-full max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-borderPrimary bg-white px-4 pb-5 pt-3 shadow-lg lg:hidden">
           <div className="flex flex-col space-y-1">
             {NAV_LINKS.map((link) => (
               <Button key={link.href} btnType="secondary" btnDesign={'normalButton w-full text-left'} btnName={link.label} onConfirm={() => handleLinkClick(link.href)} />

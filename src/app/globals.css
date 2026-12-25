@@ -39,7 +39,7 @@ body {
   color: #132238;
   font-family: var(--font-work-sans), "Work Sans", ui-sans-serif, system-ui,
     sans-serif;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .hero-ambient-bg {
