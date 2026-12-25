@@ -15,10 +15,29 @@ export const handleDownloadCV = () => {
     document.body.removeChild(link);
 };
 
-export const openMail = () => {
-    window.location.href = `mailto:${PROFILE.email}`;
+export const openMail = ({ subject = "", body = "" } = {}) => {
+    const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+    if (isMobile) {
+        const params = [];
+        if (subject) params.push(`subject=${encodeURIComponent(subject)}`);
+        if (body) params.push(`body=${encodeURIComponent(body)}`);
+        const query = params.length ? `?${params.join("&")}` : "";
+        window.location.href = `mailto:${PROFILE.email}${query}`;
+        return;
+    }
+
+    const params = [
+        "view=cm",
+        "fs=1",
+        `to=${encodeURIComponent(PROFILE.email)}`,
+    ];
+    if (subject) params.push(`su=${encodeURIComponent(subject)}`);
+    if (body) params.push(`body=${encodeURIComponent(body)}`);
+    const gmailUrl = `https://mail.google.com/mail/?${params.join("&")}`;
+    window.open(gmailUrl, "_blank", "noopener,noreferrer");
 }
 
 export const openPhone = () => {
-     window.location.href = `${PROFILE.phoneHref}`;
+    window.location.href = `${PROFILE.phoneHref}`;
 }

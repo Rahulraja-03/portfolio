@@ -1,27 +1,14 @@
 'use client'
 
 import { NAV_LINKS, PROFILE } from "@/data/profile";
-import IconComponent from "@/components/IconComponent";
 import Button from "@/components/Button";
 import { goPage, openMail, openPhone } from "@/utils/sharedService";
 
 export default function Footer() {
   return (
-    <footer className="bg-textPrimary pb-12 pt-40 text-white lg:pt-44">
+    <footer className="bg-textPrimary pb-12 pt-35 text-white lg:pt-44">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-center justify-between gap-8 lg:flex-row">
-          {/* Brand */}
-          {/* <a
-            href="#home"
-            className="flex items-center gap-3 text-white transition-opacity hover:opacity-90"
-          >
-            <span className="flex h-11 w-11 items-center justify-center rounded-full bg-primary text-lg font-bold text-white">
-              {PROFILE.brandInitial}
-            </span>
-            <span className="text-xl font-bold tracking-tight">
-              {PROFILE.fullName}
-            </span>
-          </a> */}
 
           <div className="flex items-center gap-3 cursor-pointer normalButton" onClick={() => goPage("home")}>
             <Button btnType="rounded" radius='rounded-full' btnDesign={'flex h-11 w-11 items-center justify-center'} btnName={PROFILE.brandInitial} />

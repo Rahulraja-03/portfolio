@@ -9,7 +9,7 @@ import { goPage } from "@/utils/sharedService"
 
 export default function SkillsSection() {
     return (
-        <section id="skills" className="bg-surface py-20 lg:py-28">
+        <section id="skills" className="bg-surface py-12 lg:py-28">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-14">
                     {/* Left sticky intro column */}

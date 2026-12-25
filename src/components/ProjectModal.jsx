@@ -40,7 +40,7 @@ export default function ProjectModal({ project, onClose }) {
           }}>
 
           <Button ref={closeButtonRef} btnType={'glass-btn'} radius="rounded-full" iconName="close" iconSize={18}
-            iconSide={"left"} btnDesign={'absolute right-8 top-4 normalButton h-9 w-9'} onConfirm={() => onClose()} />
+            iconSide={"left"} btnDesign={'absolute top-2 right-2 lg:right-8 lg:top-4 normalButton h-9 w-9'} onConfirm={() => onClose()} />
 
           <p className="text-xs font-semibold uppercase tracking-widest text-white/85">
             {project.company} &bull; {project.period}

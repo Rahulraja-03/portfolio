@@ -6,7 +6,7 @@ import { CTA_BANNER } from "@/data/profile";
 
 export default function BannerSection() {
     return (
-        <section className="bg-textPrimary py-20 text-center text-white lg:py-24">
+        <section className="bg-textPrimary py-12 text-center text-white lg:py-24">
             <ScrollReveal className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
                 <h2 className="text-3xl font-bold leading-tight tracking-tight sm:text-4xl lg:text-[42px]">
                     {CTA_BANNER.heading}

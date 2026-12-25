@@ -5,7 +5,7 @@ import { EXPERIENCE } from "@/data/experience";
 
 export default function ExperienceSection() {
     return (
-        <section id="experience" className="bg-surface-light py-14 lg:py-20">
+        <section id="experience" className="bg-surface-light py-10 lg:py-20">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <ScrollReveal className="mx-auto max-w-2xl text-center">
                     <p className="title">Career Journey</p>
@@ -16,7 +16,7 @@ export default function ExperienceSection() {
                     </p>
                 </ScrollReveal>
 
-                <div className="mt-14 space-y-8">
+                <div className="mt-10 lg:mt-14 space-y-8">
                     {EXPERIENCE.map((job, idx) => (
                         <ScrollReveal key={job.id} delay={idx * 90}>
                             <ExperienceCard isCurrent={job.isCurrent} company={job.company} role={job.role} 

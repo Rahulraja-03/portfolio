@@ -28,13 +28,13 @@ export default function Home() {
                             <div className="flex lg:hidden justify-center mt-6">
                                 <ProfileCard />
                             </div>
-                            <div className="mt-8 flex flex-wrap items-center justify-center sm:justify-normal gap-4">
+                            <div className="mt-5 lg:mt-8 flex flex-wrap items-center justify-center sm:justify-normal gap-4">
                                 <Button btnType={'primary'} btnName={"Say Hello!"} btnDesign={'w-80 sm:w-50 normalButton lg:text-base px-7 py-3.5'}
                                     iconSide={"right"} iconName={"arrowRight"} iconSize={18} onConfirm={() => goPage("contact")} />
                                 <Button btnType={'outline-btn'} btnName={"Download CV"} btnDesign={'w-80 sm:w-50 normalButton lg:text-base px-6 py-3.5'}
                                     iconSide={"left"} iconName={"download"} iconSize={18} onConfirm={() => handleDownloadCV()} />
                             </div>
-                            <div className="mt-12 grid max-w-xl grid-cols-3 gap-2 sm:gap-3">
+                            <div className="mt-5 lg:mt-12 grid max-w-xl grid-cols-3 gap-2 sm:gap-3">
                                 {HERO_STATS.map((stat) => (
                                     <HeroStatusCard key={stat.label} label={stat.label} value={stat.value} />
                                 ))}

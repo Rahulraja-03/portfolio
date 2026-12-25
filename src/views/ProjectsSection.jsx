@@ -16,7 +16,7 @@ export default function ProjectsSection() {
       : PROJECTS.filter((project) => project.category === activeCategory);
 
   return (
-    <section id="projects" className="bg-white py-14 lg:py-20">
+    <section id="projects" className="bg-white py-12 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
           <p className="title">Selected Work</p>
@@ -28,13 +28,13 @@ export default function ProjectsSection() {
           </p>
         </div>
 
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-2.5" role="tablist" aria-label="Filter projects by role">
+        <div className="mt-5 lg:mt-10 flex flex-wrap items-center justify-center gap-2.5" role="tablist" aria-label="Filter projects by role">
           {PROJECT_CATEGORIES.map((category) => {
             const isActive = activeCategory === category;
             const count = category === "All" ? PROJECTS.length : PROJECTS.filter((p) => p.category === category).length;
             return (
               <Button key={category} aria-selected={isActive} btnType={isActive ? 'primary' : 'outline-btn'} radius="rounded-full"
-                btnName={category} btnDesign={'normalButton px-5 py-2'} count={count}
+                btnName={category} btnDesign={'normalButton w-36 lg:w-auto px-5 py-2'} count={count}
                 countDesign={`${isActive ? "bg-white/20 text-white" : "bg-surface text-muted"}`}
                 onConfirm={() => setActiveCategory(category)} />
             );

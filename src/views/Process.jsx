@@ -6,7 +6,7 @@ import { PROCESS_SECTION } from "@/data/profile";
 
 export default function Process() {
     return (
-        <section id="process" className="bg-surface pb-20 lg:pb-28 -mt-16 lg:-mt-20 pt-36 lg:pt-44">
+        <section id="process" className="bg-surface pb-12 lg:pb-28 -mt-26 lg:-mt-20 pt-36 lg:pt-44">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
                     <ScrollReveal className="lg:col-span-5">
