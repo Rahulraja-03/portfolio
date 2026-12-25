@@ -3,7 +3,7 @@ import ScrollReveal from "@/components/ScrollReveal";
 import { PROFILE } from "@/data/profile";
 import ProfileCard from "@/components/ProfileCard";
 import Button from "@/components/Button";
-import { goPage, handleDownloadCV } from "@/utils/sharedService";
+import { goPage, handleDownloadCV, openMail, openPhone } from "@/utils/sharedService";
 
 export default function About() {
     return (
@@ -20,9 +20,9 @@ export default function About() {
                                 <ProfileCard isDetail={false} />
                                 <div className="absolute -bottom-5 left-1/2 flex -translate-x-1/2 items-center gap-2 rounded-lg border border-borderPrimary bg-white p-2 soft-shadow">
                                     <Button btnType={'iconBtn'} btnDesign={'h-10 w-10 normalButton'}
-                                        iconSide={"left"} iconName={"mail"} iconSize={18} onConfirm={() => { }} />
+                                        iconSide={"left"} iconName={"mail"} iconSize={18} onConfirm={() => openMail()} />
                                     <Button btnType={'iconBtn'} btnDesign={'h-10 w-10 normalButton'}
-                                        iconSide={"left"} iconName={"phone"} iconSize={18} onConfirm={() => { }} />
+                                        iconSide={"left"} iconName={"phone"} iconSize={18} onConfirm={() => openPhone()} />
                                     <Button btnType={'iconBtn'} btnDesign={'h-10 w-10 normalButton'}
                                         iconSide={"left"} iconName={"download"} iconSize={18} onConfirm={() => handleDownloadCV()} />
                                     <Button btnType={'iconBtn'} btnDesign={'h-10 w-10 normalButton'}

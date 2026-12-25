@@ -14,3 +14,11 @@ export const handleDownloadCV = () => {
     link.click();
     document.body.removeChild(link);
 };
+
+export const openMail = () => {
+    window.location.href = `mailto:${PROFILE.email}`;
+}
+
+export const openPhone = () => {
+     window.location.href = `${PROFILE.phoneHref}`;
+}

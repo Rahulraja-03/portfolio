@@ -1,6 +1,6 @@
 'use client'
+
 import Button from "@/components/Button";
-import IconComponent from "@/components/IconComponent";
 import ScrollReveal from "@/components/ScrollReveal";
 import { CTA_BANNER } from "@/data/profile";
 

@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import { NAV_LINKS, PROFILE } from "@/data/profile";
-import IconComponent from "@/components/IconComponent";
 import Button from "@/components/Button";
 import { goPage } from "@/utils/sharedService";
 

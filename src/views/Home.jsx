@@ -6,14 +6,11 @@ import HeroStatusCard from "@/components/HeroStatusCard";
 import ProfileCard from "@/components/ProfileCard";
 
 export default function Home() {
-
-
     return (
         <>
             <section id="home" className="hero-ambient-bg pt-8 lg:pt-20">
                 <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                     <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
-                        {/* Left column */}
                         <div className="lg:col-span-7">
                             <span className="inline-flex items-center gap-2 rounded-full border border-primary-soft bg-white/80 px-4 py-1.5 text-sm font-medium text-primary-dark shadow-sm backdrop-blur-sm">
                                 <span className="h-2 w-2 rounded-full bg-primary" />

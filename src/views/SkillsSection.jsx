@@ -2,7 +2,6 @@
 
 import Badge from "@/components/Badge"
 import Button from "@/components/Button"
-import IconComponent from "@/components/IconComponent"
 import ScrollReveal from "@/components/ScrollReveal"
 import SkillsCard from "@/components/SkillsCard"
 import { ADDITIONAL_TECHNOLOGIES, SKILL_GROUPS } from "@/data/skills"

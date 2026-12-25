@@ -1,5 +1,9 @@
+'use client'
+
 import { NAV_LINKS, PROFILE } from "@/data/profile";
 import IconComponent from "@/components/IconComponent";
+import Button from "@/components/Button";
+import { goPage, openMail, openPhone } from "@/utils/sharedService";
 
 export default function Footer() {
   return (
@@ -7,7 +11,7 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-center justify-between gap-8 lg:flex-row">
           {/* Brand */}
-          <a
+          {/* <a
             href="#home"
             className="flex items-center gap-3 text-white transition-opacity hover:opacity-90"
           >
@@ -17,61 +21,36 @@ export default function Footer() {
             <span className="text-xl font-bold tracking-tight">
               {PROFILE.fullName}
             </span>
-          </a>
+          </a> */}
 
-          {/* Navigation links */}
-          <nav
-            aria-label="Footer navigation"
-            className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3"
-          >
+          <div className="flex items-center gap-3 cursor-pointer normalButton" onClick={() => goPage("home")}>
+            <Button btnType="rounded" radius='rounded-full' btnDesign={'flex h-11 w-11 items-center justify-center'} btnName={PROFILE.brandInitial} />
+            <p className="text-xl font-bold tracking-tight text-white">
+              {PROFILE.fullName}
+            </p>
+          </div>
+          <nav aria-label="Footer navigation" className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
             {NAV_LINKS.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                className="text-sm font-medium text-textQuaternary transition-colors hover:text-white"
-              >
-                {link.label}
-              </a>
+              <Button key={link.href} btnType="custom" btnDesign={'text-sm font-medium text-textQuaternary transition-colors hover:text-white normalButton'} btnName={link.label} onConfirm={() => goPage(link.href)} />
             ))}
-            <a
-              href="#contact"
-              className="text-sm font-medium text-textQuaternary transition-colors hover:text-white"
-            >
-              Contact
-            </a>
+            <Button btnType="custom" btnDesign={'text-sm font-medium text-textQuaternary transition-colors hover:text-white normalButton'} btnName={"Contact"} onConfirm={() => goPage("contact")} />
           </nav>
+          <Button btnType={'custom'} iconName="arrowUp" iconSize={16}
+            iconSide={"left"} btnName={'Top'} btnDesign={'normalButton inline-flex items-center gap-2 rounded-md border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium text-white/90 transition-colors hover:border-primary hover:bg-primary hover:text-white'}
+            onConfirm={() => goPage("home")} />
 
-          {/* Back to top */}
-          <a
-            href="#home"
-            aria-label="Back to top"
-            className="inline-flex items-center gap-2 rounded-md border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium text-white/90 transition-colors hover:border-primary hover:bg-primary hover:text-white"
-          >
-            <IconComponent iconName="arrowUp" iconSize={16} />
-            Top
-          </a>
         </div>
 
         <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-8 text-center text-sm text-textQuinary sm:flex-row sm:text-left">
-          <p>
-            &copy; {PROFILE.copyrightYear} {PROFILE.fullName}. All rights
-            reserved.
-          </p>
+          <p>&copy; {PROFILE.copyrightYear} {PROFILE.fullName}. All rights reserved.</p>
           <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
-            <a
-              href={`mailto:${PROFILE.email}`}
-              className="transition-textQuinary hover:text-white"
-            >
-              {PROFILE.email}
-            </a>
-            <a
-              href={PROFILE.phoneHref}
-              className="transition-textQuinary hover:text-white"
-            >
-              {PROFILE.phone}
-            </a>
+            <Button btnType={'custom'} btnName={PROFILE.email} btnDesign={'normalButton transition-textQuinary hover:text-white'}
+              onConfirm={() => openMail()} />
+            <Button btnType={'custom'} btnName={PROFILE.phone} btnDesign={'normalButton transition-textQuinary hover:text-white'}
+              onConfirm={() => openPhone()} />
           </div>
         </div>
+
       </div>
     </footer>
   );

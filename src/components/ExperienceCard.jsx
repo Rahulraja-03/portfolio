@@ -1,3 +1,4 @@
+import { goPage } from "@/utils/sharedService";
 import Button from "./Button";
 import IconComponent from "./IconComponent";
 
@@ -74,7 +75,7 @@ export default function ExperienceCard(
                     <IconComponent iconName="arrowRight" iconSize={15} />
                 </a> */}
                 <Button btnType={'textBtn'} btnName={'View projects'} btnDesign={'normalButton'} iconSide={"right"} 
-                iconName={"arrowRight"} iconSize={15} onConfirm={() => { }} />
+                iconName={"arrowRight"} iconSize={15} onConfirm={() => goPage('projects')} />
             </div>
         </article>
     );

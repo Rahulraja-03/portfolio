@@ -1,4 +1,5 @@
-import IconComponent from "@/components/IconComponent";
+'use client'
+
 import ProcessCard from "@/components/ProcessCard";
 import ScrollReveal from "@/components/ScrollReveal";
 import { PROCESS_SECTION } from "@/data/profile";
