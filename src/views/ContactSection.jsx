@@ -106,8 +106,8 @@ export default function ContactSection() {
               <Badge role="status" iconSide={'left'} iconName={"check"} iconSize={16} badgeDesign={'mt-2 gap-2 rounded-lg bg-primary-tint px-4 py-2.5 text-sm font-medium text-primary-dark'}
                 badgeName={`Your email client should open with this message pre-filled. You can also email ${PROFILE.email} directly.`} />
             )}
-            <div className="pt-5">
-              <Button btnName={'Submit'} btnDesign={'px-7 py-3.5'} iconSide={'right'} iconName="send" iconSize={16} onConfirm={handleSubmit} />
+            <div className="pt-5 flex items-center justify-center sm:block">
+              <Button btnName={'Submit'} btnDesign={'w-50 sm:w-auto px-7 py-3.5'} iconSide={'right'} iconName="send" iconSize={16} onConfirm={handleSubmit} />
             </div>
           </div>
         </div>
