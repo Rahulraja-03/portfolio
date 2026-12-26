@@ -2,8 +2,6 @@
 
 @theme inline {
   --font-sans: var(--font-work-sans), "Work Sans", ui-sans-serif, system-ui, sans-serif;
-
-  /* inspired palette tokens */
   --color-primary: #a53dff;
   --color-primary-dark: #8431cc;
   --color-primary-soft: #edd8ff;
@@ -82,7 +80,6 @@ body {
   transform: translateY(-4px);
 }
 
-/* Subtle section reveal animation */
 .reveal-hidden {
   opacity: 0;
   transform: translateY(18px);
@@ -113,13 +110,11 @@ body {
   }
 }
 
-/* Accessible focus ring */
 :focus-visible {
   outline: 2px solid #a53dff;
   outline-offset: 2px;
 }
 
-/* Modal animation */
 @keyframes modalFadeIn {
   from {
     opacity: 0;

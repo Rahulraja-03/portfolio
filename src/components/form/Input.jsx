@@ -1,7 +1,7 @@
 export default function Input({isRequired=true,inputType ="text", labelName, placeholder, value, handleChange}) {
     return (
         <div>
-            {labelName && <label className="block text-sm font-medium text-navy-soft mt-2">
+            {labelName && <label className="block text-sm font-medium text-navy-soft mt-4 lg:mt-7">
                    {labelName} {isRequired && <span className="text-primary">*</span>}
             </label>}
             <input type={inputType} required={isRequired} value={value} onChange={handleChange} placeholder={placeholder}

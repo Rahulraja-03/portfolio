@@ -1,9 +1,3 @@
-/**
- * Central personal profile & page copy.
- * Edit this file to update headings, contact info, stats, or navigation links
- * without modifying any layout or component code.
- */
-
 export const PROFILE = {
   fullName: "Rahulraja G",
   resumeDisplayName: "RAHULRAJA.G",

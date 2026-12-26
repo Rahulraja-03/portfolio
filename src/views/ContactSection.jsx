@@ -67,7 +67,6 @@ export default function ContactSection() {
     <section id="contact" className="relative z-10 -mb-24 bg-transparent pt-12 lg:-mb-28 lg:pt-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 rounded-2xl border border-borderPrimary/80 bg-white p-6 card-shadow sm:p-10 lg:grid-cols-12 lg:gap-12 lg:p-16">
-          {/* Left column: Contact info */}
           <div className="lg:col-span-5">
             <h2 className="text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl">
               Let&apos;s discuss your project
@@ -86,14 +85,12 @@ export default function ContactSection() {
                 btnIconName={"download"} onConfirm={() => handleDownloadCV()} />
             </div>
           </div>
-
-          {/* Right column: Contact form */}
           <div className="lg:col-span-7">
             <p className="text-base leading-relaxed text-muted">
               Prefer to write a quick note? Fill out the form below to open a
               pre-filled email in your default mail client.
             </p>
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 mt-4 lg:mt-6 space-y-4 lg:space-y-5">
+            <div className="grid grid-cols-1 sm:gap-5 sm:grid-cols-2">
               <Input labelName="Name" placeholder="Your name" value={formData.name} handleChange={(e) => handleChange("name", e.target.value)} />
               <Input inputType="email" labelName="Email" placeholder="you@example.com" value={formData.email} handleChange={(e) => handleChange("email", e.target.value)} />
 

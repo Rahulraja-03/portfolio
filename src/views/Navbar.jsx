@@ -37,20 +37,16 @@ export default function Navbar() {
           </p>
         </div>
 
-        {/* Desktop navigation */}
         <nav aria-label="Primary navigation" className="hidden items-center gap-1 lg:flex">
           {NAV_LINKS.map((link) => (
             <Button key={link.href} btnType="secondary" btnDesign={'normalButton'} btnName={link.label} onConfirm={() => handleLinkClick(link.href)} />
           ))}
           <Button btnName="Contact" btnDesign={'ml-3 normalButton'} onConfirm={() => handleLinkClick("contact")} />
         </nav>
-
-        {/* Mobile menu toggle */}
         <Button btnType={'outline'} iconSide={"left"} btnDesign={'h-10 w-10 normalButton lg:hidden'}
           iconName={menuOpen ? "close" : "menu"} iconSize={20} onConfirm={() => setMenuOpen((prev) => !prev)} />
       </div>
 
-      {/* Mobile slide-down menu */}
       {menuOpen && (
         <nav id="mobile-navigation" aria-label="Mobile navigation"
           className="absolute inset-x-0 top-full max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-borderPrimary bg-white px-4 pb-5 pt-3 shadow-lg lg:hidden">

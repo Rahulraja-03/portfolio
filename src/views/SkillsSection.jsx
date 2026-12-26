@@ -12,7 +12,6 @@ export default function SkillsSection() {
         <section id="skills" className="bg-surface py-12 lg:py-28">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-14">
-                    {/* Left sticky intro column */}
                     <ScrollReveal className="lg:sticky lg:top-28 lg:col-span-5">
                         <p className="title">Technical Stack</p>
                         <h2 className="mt-2 subtitle">Skills &amp; Tools</h2>
@@ -34,12 +33,10 @@ export default function SkillsSection() {
                             </div>
                         </div>
 
-                        <div className="mt-8">
-                            <Button btnName="Say Hello!" btnDesign={'normalButton px-6 py-3 font-semibold'} onConfirm={() => goPage("contact")} />
+                        <div className="mt-8 flex item-center justify-center lg:block">
+                            <Button btnName="Say Hello!" btnDesign={'w-50 lg:w-auto normalButton px-6 py-3 font-semibold'} onConfirm={() => goPage("contact")} />
                         </div>
                     </ScrollReveal>
-
-                    {/* Right elevated stack cards with purple hover accent bar */}
                     <div className="space-y-4 lg:col-span-7">
                         {SKILL_GROUPS.map((group, idx) => (
                             <ScrollReveal key={group.category} delay={idx * 50}>

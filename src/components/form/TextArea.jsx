@@ -1,7 +1,7 @@
 export default function TextArea({isRequired=true, labelName, placeholder, value, handleChange}) {
     return (
         <div>
-            {labelName && <label className="block text-sm font-medium text-navy-soft mt-6">
+            {labelName && <label className="block text-sm font-medium text-navy-soft mt-4 lg:mt-6">
                    {labelName} {isRequired && <span className="text-primary">*</span>}
             </label>}
             <textarea required={isRequired} rows={4} value={value} onChange={handleChange} placeholder={placeholder}

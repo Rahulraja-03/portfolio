@@ -15,25 +15,6 @@ export default function EducationSection(){
                 {EDUCATION.map((item, idx) => (
                   <ScrollReveal key={item.id} delay={idx * 70}>
                     <EducationCard item={item}/>
-                    {/* <article className="flex h-full flex-col rounded-xl border border-borderPrimary bg-white p-7 hover-shadow">
-                      <div className="flex items-center justify-between gap-3">
-                        <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary-soft/70 text-primary">
-                          <IconComponent iconName={edu.icon} iconSize={24} />
-                        </span>
-                        <span className="rounded-full bg-primary-tint px-3.5 py-1 text-sm font-bold text-primary-dark">
-                          {edu.score}
-                        </span>
-                      </div>
-                      <p className="mt-5 text-xs font-semibold uppercase tracking-wider text-subtle">
-                        {edu.level}
-                      </p>
-                      <h3 className="mt-1.5 text-lg font-bold leading-snug text-textPrimary">
-                        {edu.degree}
-                      </h3>
-                      <p className="mt-2 text-sm font-medium text-textSecondary">
-                        {edu.institution}
-                      </p>
-                    </article> */}
                   </ScrollReveal>
                 ))}
               </div>

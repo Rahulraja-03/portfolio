@@ -1,7 +1,3 @@
-/**
- * Technical skills and education details transcribed directly from Rahulraja_resume.pdf.
- */
-
 export const SKILL_GROUPS = [
   {
     category: "Languages",
@@ -37,7 +33,7 @@ export const SKILL_GROUPS = [
     category: "Tools & Platforms",
     icon: "cloud",
     description: "Cloud storage, deployment environments, and version control.",
-    items: ["Azure", "GitHub"],
+    items: ["Azure", "GitHub", "Chatgpt", "Claude", "Antigravity"],
   },
 ];
 

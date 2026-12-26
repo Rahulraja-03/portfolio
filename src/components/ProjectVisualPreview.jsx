@@ -1,21 +1,14 @@
 import { VISUAL_ICON_MAP } from "@/data/projects";
 import IconComponent from "./IconComponent";
 
-
-
-
 export default function ProjectVisualPreview({ project, accentFrom, accentTo }) {
     const iconName = VISUAL_ICON_MAP[project.visualType] || "layers";
-
 
     return (
         <div className="relative flex h-44 w-full items-center justify-center overflow-hidden p-5 sm:h-48"
             style={{background: `linear-gradient(135deg, ${accentFrom} 0%, ${accentTo} 100%)`}} aria-hidden="true">
-            {/* Subtle geometric backdrop shapes */}
             <div className="pointer-events-none absolute -right-10 -top-10 h-32 w-32 rounded-full bg-white/10" />
             <div className="pointer-events-none absolute -bottom-12 -left-8 h-36 w-36 rounded-full bg-white/10" />
-
-            {/* Minimalist product window mockup tailored to each domain */}
             <div className="relative z-10 w-full max-w-[260px] rounded-xl border border-white/25 bg-white/15 p-3.5 text-white shadow-lg backdrop-blur-md transition-transform duration-300 group-hover:scale-[1.03]">
                 <div className="mb-3 flex items-center justify-between">
                     <div className="flex items-center gap-1.5">
@@ -39,8 +32,6 @@ export default function ProjectVisualPreview({ project, accentFrom, accentTo }) 
                         <p className="truncate text-[11px] text-white/80">{project.role}</p>
                     </div>
                 </div>
-
-                {/* Clean domain-specific visual rhythm bars */}
                 {project.visualType === "analytics" ? (
                     <div className="mt-3 flex h-7 items-end gap-1.5 rounded-lg bg-white/10 px-2.5 pb-1.5 pt-2">
                         {[40, 68, 52, 86, 62, 95, 76].map((h, i) => (

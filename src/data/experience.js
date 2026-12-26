@@ -1,7 +1,3 @@
-/**
- * Professional experience timeline derived directly from Rahulraja_resume.pdf.
- */
-
 export const EXPERIENCE = [
   {
     id: "tangent-cloud",
