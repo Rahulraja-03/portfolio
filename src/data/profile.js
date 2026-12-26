@@ -25,7 +25,7 @@ export const PROFILE = {
 
 export const HERO_STATS = [
   { value: "3+", label: "Years Experience" },
-  { value: "8", label: "Projects Delivered" },
+  { value: "10", label: "Projects Delivered" },
   { value: "2", label: "Companies" },
 ];
 

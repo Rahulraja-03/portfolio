@@ -181,6 +181,46 @@ export const PROJECTS = [
     ],
     technologies: ["Angular", "Bootstrap", "ASP.NET", "C#", "MongoDB"],
   },
+  {
+    id: "valetbees",
+    title: "Valetbees – Valet Parking Service",
+    shortTitle: "Valetbees",
+    subtitle: "Valet Parking Service",
+    company: "Sigma4Solutions",
+    period: "Sep 2023 – Dec 2024",
+    category: "Front-End",
+    role: "Front-End Developer",
+    teamSize: 5,
+    visualType: "parking",
+    summary:
+      "Cross-platform React Native mobile app for valet parking with real-time availability updates, parking status notifications, and backend sync.",
+    highlights: [
+      "Developed the front-end of Valetbees, a valet parking service, using React Native for cross-platform mobile app development.",
+      "Integrated real-time updates and notifications to users about valet availability and parking status.",
+      "Collaborated with back-end developers to ensure efficient data handling and communication between the app and the server.",
+    ],
+    technologies: ["React Native", "CSS"],
+  },
+  {
+    id: "e-gate-pass",
+    title: "E-Gate Pass System – Visitor Management",
+    shortTitle: "E-Gate Pass",
+    subtitle: "Visitor Management System",
+    company: "Sigma4Solutions",
+    period: "Sep 2023 – Dec 2024",
+    category: "Front-End",
+    role: "Front-End Developer",
+    teamSize: 2,
+    visualType: "gatePass",
+    summary:
+      "Secure cross-platform mobile system for visitor and employee entry/exit tracking, real-time check-ins, and approval workflows.",
+    highlights: [
+      "Designed and developed a secure visitor and employee management system to monitor and manage entry and exit points of a facility.",
+      "Built responsive, user-friendly mobile interfaces using React Native and styled components with CSS.",
+      "Focused on providing a seamless user experience for real-time check-ins, approvals, and tracking of visitor activity.",
+    ],
+    technologies: ["React Native", "CSS"],
+  },
 ];
 
 export const VISUAL_ICON_MAP = {
@@ -192,6 +232,8 @@ export const VISUAL_ICON_MAP = {
   analytics: "barChart",
   sheets: "table",
   adminCommerce: "shield",
+  parking: "car",
+  gatePass: "idCard",
 };
 
 export const CARD_BG_COLORS = [

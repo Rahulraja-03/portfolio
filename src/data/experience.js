@@ -36,21 +36,27 @@ export const EXPERIENCE = [
     periodNote: "1 year 4 months",
     isCurrent: false,
     summary:
-      "Delivered full-stack and backend solutions for event management, energy analytics, spreadsheet-driven product management, and role-based e-commerce platforms using Angular, ASP.NET, C#, MongoDB, MySQL, AWS, and Google APIs.",
+      "Delivered full-stack, backend, and mobile solutions for event management, energy analytics, spreadsheet-driven product management, role-based e-commerce, valet parking, and visitor management using Angular, React Native, ASP.NET, C#, MongoDB, MySQL, AWS, and Google APIs.",
     highlights: [
       "Developed and launched EveCaliber with event scheduling, rental inventory tracking, booking, and real-time notifications.",
       "Built secure ASP.NET/C# APIs and MySQL/Entity Framework data models for Connect2Save energy analytics.",
       "Automated bulk shop product onboarding from Google Sheets/Excel into Butter Biscuits via Google APIs.",
       "Built ShowMyProducts storefront and role-based Super Admin / Admin panel with payment integration.",
+      "Developed the React Native front-end for Valetbees with real-time valet availability updates and parking status notifications.",
+      "Designed and built the E-Gate Pass System mobile app in React Native for real-time visitor check-ins, approvals, and entry/exit tracking.",
     ],
     projectTitles: [
       "EveCaliber",
       "Connect2Save",
       "Butter Biscuits",
       "ShowMyProducts",
+      "Valetbees",
+      "E-Gate Pass System",
     ],
     technologies: [
       "Angular",
+      "React Native",
+      "CSS",
       "Bootstrap",
       "ASP.NET",
       "C#",
