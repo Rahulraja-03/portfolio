@@ -57,5 +57,5 @@ export const openMail = ({ subject = "", body = "" } = {}) => {
 }
 
 export const openPhone = () => {
-    window.location.href = `${PROFILE.phoneHref}`;
+    window.location.href = PROFILE.phoneHref;
 }

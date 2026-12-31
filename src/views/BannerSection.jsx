@@ -3,6 +3,7 @@
 import Button from "@/components/Button";
 import ScrollReveal from "@/components/ScrollReveal";
 import { CTA_BANNER } from "@/data/profile";
+import { goPage } from "@/utils/sharedService";
 
 export default function BannerSection() {
     return (
