@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { NAV_LINKS, PROFILE } from "@/data/profile";
+import { NAV_LINKS } from "@/data/profile";
 import Button from "@/components/Button";
 import { goPage } from "@/utils/sharedService";
 import BrandButton from "@/components/BrandButton";

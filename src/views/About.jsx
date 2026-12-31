@@ -39,7 +39,7 @@ export default function About() {
                                         </div>
                                         <div className="flex items-center gap-2.5">
                                             <Badge iconSide="left" iconName="cloud" iconSize={14} badgeDesign={'flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-primary-tint text-primary'} />
-                                            <span>Azure, Aws &amp; GitHub</span>
+                                            <span>Azure, Aws &amp; GitHub.</span>
                                         </div>
                                     </div>
 
