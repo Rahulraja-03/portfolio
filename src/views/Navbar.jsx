@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { NAV_LINKS, PROFILE } from "@/data/profile";
 import Button from "@/components/Button";
 import { goPage } from "@/utils/sharedService";
+import BrandButton from "@/components/BrandButton";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -30,13 +31,7 @@ export default function Navbar() {
       : "bg-white/85 backdrop-blur-sm"
       }`}>
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center gap-3 cursor-pointer normalButton" onClick={() => handleLinkClick("home")}>
-          <Button btnType="rounded" radius='rounded-full' btnDesign={'flex h-11 w-11 items-center justify-center'} btnName={PROFILE.brandInitial} />
-          <p className="text-xl font-bold tracking-tight sm:text-2xl text-textPrimary">
-            {PROFILE.shortName}
-          </p>
-        </div>
-
+        <BrandButton onConfirm={() => handleLinkClick("home")} />
         <nav aria-label="Primary navigation" className="hidden items-center gap-1 lg:flex">
           {NAV_LINKS.map((link) => (
             <Button key={link.href} btnType="secondary" btnDesign={'normalButton'} btnName={link.label} onConfirm={() => handleLinkClick(link.href)} />
@@ -44,7 +39,10 @@ export default function Navbar() {
           <Button btnName="Contact" btnDesign={'ml-3 normalButton'} onConfirm={() => handleLinkClick("contact")} />
         </nav>
         <Button btnType={'outline'} iconSide={"left"} btnDesign={'h-10 w-10 normalButton lg:hidden'}
-          iconName={menuOpen ? "close" : "menu"} iconSize={20} onConfirm={() => setMenuOpen((prev) => !prev)} />
+          iconName={menuOpen ? "close" : "menu"} iconSize={20}
+          aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
+          aria-expanded={menuOpen} aria-controls="mobile-navigation"
+          onConfirm={() => setMenuOpen((prev) => !prev)} />
       </div>
 
       {menuOpen && (

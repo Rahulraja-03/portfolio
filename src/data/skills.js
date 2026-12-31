@@ -33,7 +33,7 @@ export const SKILL_GROUPS = [
     category: "Tools & Platforms",
     icon: "cloud",
     description: "Cloud storage, deployment environments, and version control.",
-    items: ["Azure", "GitHub", "Chatgpt", "Claude", "Antigravity"],
+    items: ["Azure", "GitHub", "ChatGPT", "Claude", "Antigravity"],
   },
 ];
 
@@ -51,7 +51,7 @@ export const ADDITIONAL_TECHNOLOGIES = [
 export const EDUCATION = [
   {
     id: "be-cse",
-    degree: "B.E Computer and Science Engineering",
+    degree: "B.E. Computer Science and Engineering",
     institution: "KIT & KIM",
     score: "81%",
     level: "Undergraduate Degree",

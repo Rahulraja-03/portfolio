@@ -33,7 +33,7 @@ export default function ProjectsSection() {
             const isActive = activeCategory === category;
             const count = category === "All" ? PROJECTS.length : PROJECTS.filter((p) => p.category === category).length;
             return (
-              <Button key={category} aria-selected={isActive} btnType={isActive ? 'primary' : 'outline-btn'} radius="rounded-full"
+              <Button key={category} role="tab" aria-selected={isActive} btnType={isActive ? 'primary' : 'outline-btn'} radius="rounded-full"
                 btnName={category} btnDesign={'normalButton w-36 lg:w-auto px-5 py-2'} count={count}
                 countDesign={`${isActive ? "bg-white/20 text-white" : "bg-surface text-muted"}`}
                 onConfirm={() => setActiveCategory(category)} />

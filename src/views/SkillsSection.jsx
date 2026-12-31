@@ -33,7 +33,7 @@ export default function SkillsSection() {
                             </div>
                         </div>
 
-                        <div className="mt-8 flex item-center justify-center lg:block">
+                        <div className="mt-8 flex items-center justify-center lg:block">
                             <Button btnName="Say Hello!" btnDesign={'w-50 lg:w-auto normalButton px-6 py-3 font-semibold'} onConfirm={() => goPage("contact")} />
                         </div>
                     </ScrollReveal>

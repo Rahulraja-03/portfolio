@@ -10,8 +10,8 @@ export default function Home() {
         <>
             <section id="home" className="hero-ambient-bg pt-8 lg:pt-20">
                 <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-                    <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
-                        <div className="lg:col-span-7">
+                    <div className="grid grid-cols-1 items-center gap-6 lg:grid-cols-12 lg:gap-x-10 lg:gap-y-0">
+                        <div className="lg:col-span-7 lg:self-end">
                             <span className="inline-flex items-center gap-2 rounded-full border border-primary-soft bg-white/80 px-4 py-1.5 text-sm font-medium text-primary-dark shadow-sm backdrop-blur-sm">
                                 <span className="h-2 w-2 rounded-full bg-primary" />
                                 {PROFILE.title}
@@ -25,13 +25,17 @@ export default function Home() {
                             <p className="mt-6 max-w-2xl leading-relaxed text-textSecondary text-base sm:text-lg">
                                 {PROFILE.summary}
                             </p>
-                            <div className="flex lg:hidden justify-center mt-6">
-                                <ProfileCard />
-                            </div>
-                            <div className="mt-5 lg:mt-8 flex flex-wrap items-center justify-center sm:justify-normal gap-4">
-                                <Button btnType={'primary'} btnName={"Say Hello!"} btnDesign={'w-80 sm:w-50 normalButton lg:text-base px-7 py-3.5'}
+                        </div>
+
+                        <div className="flex justify-center lg:col-span-5 lg:row-span-2 lg:justify-end">
+                            <ProfileCard preload={true} />
+                        </div>
+
+                        <div className="lg:col-span-7 lg:self-start">
+                            <div className="mt-2 lg:mt-8 flex flex-wrap items-center justify-center sm:justify-normal gap-4">
+                                <Button btnType={'primary'} btnName={"Say Hello!"} btnDesign={'w-full max-w-xs sm:w-50 normalButton lg:text-base px-7 py-3.5'}
                                     iconSide={"right"} iconName={"arrowRight"} iconSize={18} onConfirm={() => goPage("contact")} />
-                                <Button btnType={'outline-btn'} btnName={"Download CV"} btnDesign={'w-80 sm:w-50 normalButton lg:text-base px-6 py-3.5'}
+                                <Button btnType={'outline-btn'} btnName={"Download CV"} btnDesign={'w-full max-w-xs sm:w-50 normalButton lg:text-base px-6 py-3.5'}
                                     iconSide={"left"} iconName={"download"} iconSize={18} onConfirm={() => handleDownloadCV()} />
                             </div>
                             <div className="mt-5 lg:mt-12 grid max-w-xl grid-cols-3 gap-2 sm:gap-3">
@@ -39,10 +43,6 @@ export default function Home() {
                                     <HeroStatusCard key={stat.label} label={stat.label} value={stat.value} />
                                 ))}
                             </div>
-                        </div>
-
-                        <div className="hidden lg:flex justify-center lg:col-span-5 lg:justify-end">
-                            <ProfileCard />
                         </div>
                     </div>
                 </div>

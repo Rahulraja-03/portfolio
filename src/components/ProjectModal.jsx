@@ -40,7 +40,8 @@ export default function ProjectModal({ project, onClose }) {
           }}>
 
           <Button ref={closeButtonRef} btnType={'glass-btn'} radius="rounded-full" iconName="close" iconSize={18}
-            iconSide={"left"} btnDesign={'absolute top-2 right-2 lg:right-8 lg:top-4 normalButton h-9 w-9'} onConfirm={() => onClose()} />
+            iconSide={"left"} aria-label="Close project details"
+            btnDesign={'absolute top-2 right-2 lg:right-8 lg:top-4 normalButton h-9 w-9'} onConfirm={() => onClose()} />
 
           <p className="text-xs font-semibold uppercase tracking-widest text-white/85">
             {project.company} &bull; {project.period}
@@ -113,7 +114,7 @@ export default function ProjectModal({ project, onClose }) {
           </div>
 
           <div className="flex justify-end border-t border-borderPrimary pt-5">
-            <Button ref={closeButtonRef} btnType={'primary'} btnName={'Close Details'} btnDesign={'px-5 py-2.5 normalButton'} onConfirm={() => onClose()} />
+            <Button btnType={'primary'} btnName={'Close Details'} btnDesign={'px-5 py-2.5 normalButton'} onConfirm={() => onClose()} />
           </div>
           
         </div>

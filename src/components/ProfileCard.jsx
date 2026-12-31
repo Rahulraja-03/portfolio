@@ -3,7 +3,7 @@ import profileImage from "@/assets/images/profile.png";
 import IconComponent from "./IconComponent";
 import Image from "next/image";
 
-export default function ProfileCard({ isDetail = true }) {
+export default function ProfileCard({ isDetail = true, preload = false }) {
     return (
         <div className="relative w-full max-w-[340px]">
             <div className={`relative border border-borderPrimary/90 bg-white card-shadow ${isDetail ? 'rounded-3xl p-5 sm:p-6' : 'rounded-lg p-2'}`}>
@@ -11,7 +11,7 @@ export default function ProfileCard({ isDetail = true }) {
                     <Image
                         src={profileImage}
                         alt={PROFILE.photoAlt}
-                        preload={true}
+                        preload={preload}
                         sizes="(max-width: 640px) 260px, 290px"
                         className="mx-auto aspect-square w-full max-w-[281px] object-contain"
                     />
